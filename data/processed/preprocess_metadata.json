@@ -1,0 +1,49 @@
+{
+  "rows_cleaned": 1820,
+  "rows_train": 1455,
+  "rows_test": 365,
+  "train_end": "2023-10-19",
+  "test_start": "2023-10-20",
+  "cleaning_report": {
+    "dropped_missing_core": 0,
+    "dropped_duplicates": 0,
+    "dropped_negative": 0,
+    "zeros_retained": 3
+  },
+  "columns": [
+    "zone",
+    "date",
+    "consumption",
+    "is_anomaly",
+    "anomaly_type",
+    "anomaly_event_id",
+    "rainfall_mm",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "doy_sin",
+    "doy_cos",
+    "consumption_lag_1",
+    "consumption_lag_2",
+    "consumption_lag_7",
+    "consumption_rolling_7",
+    "consumption_rolling_28",
+    "consumption_rolling_std_7",
+    "lag1_dev",
+    "lag1_over_28",
+    "lag_momentum",
+    "rainfall_lag_1",
+    "rainfall_rolling_7",
+    "reservoir_lag_1"
+  ],
+  "leakage_fix": "consumption_rolling_7 uses shift(1) before rolling",
+  "clip_columns": [
+    "consumption_lag_1",
+    "consumption_lag_2",
+    "consumption_lag_7",
+    "lag1_dev",
+    "lag1_over_28"
+  ],
+  "clip_bounds_fitted_on": "train only",
+  "assumption": "same-day rainfall_mm treated as a met-office forecast input"
+}

@@ -1,0 +1,34 @@
+# Python environments, bytecode, caches and build output
+.venv/
+ena/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+
+# Secrets (keep the example template)
+.env
+.env.*
+!.env.example
+frontend/.env.local
+
+# Local runtime/user data
+runtime/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Notebook checkpoints
+.ipynb_checkpoints/

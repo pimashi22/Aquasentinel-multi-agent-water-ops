@@ -1,0 +1,1826 @@
+date,region,reservoir_name,reservoir_pct_full
+2023-01-01,Central,Flathead Lake,61.4
+2023-01-02,Central,Flathead Lake,60.8
+2023-01-03,Central,Flathead Lake,64.4
+2023-01-04,Central,Flathead Lake,63.6
+2023-01-05,Central,Flathead Lake,62.9
+2023-01-06,Central,Flathead Lake,64.1
+2023-01-07,Central,Flathead Lake,63.2
+2023-01-08,Central,Flathead Lake,62.3
+2023-01-09,Central,Flathead Lake,61.5
+2023-01-10,Central,Flathead Lake,61.7
+2023-01-11,Central,Flathead Lake,61.0
+2023-01-12,Central,Flathead Lake,66.3
+2023-01-13,Central,Flathead Lake,65.4
+2023-01-14,Central,Flathead Lake,64.4
+2023-01-15,Central,Flathead Lake,63.5
+2023-01-16,Central,Flathead Lake,62.7
+2023-01-17,Central,Flathead Lake,67.9
+2023-01-18,Central,Flathead Lake,67.1
+2023-01-19,Central,Flathead Lake,67.2
+2023-01-20,Central,Flathead Lake,66.3
+2023-01-21,Central,Flathead Lake,65.4
+2023-01-22,Central,Flathead Lake,64.6
+2023-01-23,Central,Flathead Lake,66.3
+2023-01-24,Central,Flathead Lake,65.4
+2023-01-25,Central,Flathead Lake,64.6
+2023-01-26,Central,Flathead Lake,63.7
+2023-01-27,Central,Flathead Lake,64.5
+2023-01-28,Central,Flathead Lake,63.6
+2023-01-29,Central,Flathead Lake,67.2
+2023-01-30,Central,Flathead Lake,66.9
+2023-01-31,Central,Flathead Lake,66.0
+2023-02-01,Central,Flathead Lake,65.1
+2023-02-02,Central,Flathead Lake,64.3
+2023-02-03,Central,Flathead Lake,69.6
+2023-02-04,Central,Flathead Lake,68.6
+2023-02-05,Central,Flathead Lake,67.7
+2023-02-06,Central,Flathead Lake,69.3
+2023-02-07,Central,Flathead Lake,69.7
+2023-02-08,Central,Flathead Lake,68.9
+2023-02-09,Central,Flathead Lake,72.3
+2023-02-10,Central,Flathead Lake,71.3
+2023-02-11,Central,Flathead Lake,70.2
+2023-02-12,Central,Flathead Lake,69.1
+2023-02-13,Central,Flathead Lake,68.3
+2023-02-14,Central,Flathead Lake,68.8
+2023-02-15,Central,Flathead Lake,67.9
+2023-02-16,Central,Flathead Lake,67.0
+2023-02-17,Central,Flathead Lake,66.1
+2023-02-18,Central,Flathead Lake,66.7
+2023-02-19,Central,Flathead Lake,65.8
+2023-02-20,Central,Flathead Lake,70.2
+2023-02-21,Central,Flathead Lake,71.4
+2023-02-22,Central,Flathead Lake,79.4
+2023-02-23,Central,Flathead Lake,78.2
+2023-02-24,Central,Flathead Lake,77.0
+2023-02-25,Central,Flathead Lake,75.9
+2023-02-26,Central,Flathead Lake,74.8
+2023-02-27,Central,Flathead Lake,73.8
+2023-02-28,Central,Flathead Lake,72.8
+2023-03-01,Central,Flathead Lake,73.5
+2023-03-02,Central,Flathead Lake,77.8
+2023-03-03,Central,Flathead Lake,76.6
+2023-03-04,Central,Flathead Lake,75.4
+2023-03-05,Central,Flathead Lake,74.1
+2023-03-06,Central,Flathead Lake,73.0
+2023-03-07,Central,Flathead Lake,71.9
+2023-03-08,Central,Flathead Lake,70.8
+2023-03-09,Central,Flathead Lake,69.7
+2023-03-10,Central,Flathead Lake,68.6
+2023-03-11,Central,Flathead Lake,68.6
+2023-03-12,Central,Flathead Lake,67.5
+2023-03-13,Central,Flathead Lake,70.2
+2023-03-14,Central,Flathead Lake,69.1
+2023-03-15,Central,Flathead Lake,68.2
+2023-03-16,Central,Flathead Lake,68.9
+2023-03-17,Central,Flathead Lake,68.1
+2023-03-18,Central,Flathead Lake,67.0
+2023-03-19,Central,Flathead Lake,65.9
+2023-03-20,Central,Flathead Lake,64.9
+2023-03-21,Central,Flathead Lake,64.0
+2023-03-22,Central,Flathead Lake,62.9
+2023-03-23,Central,Flathead Lake,61.8
+2023-03-24,Central,Flathead Lake,60.7
+2023-03-25,Central,Flathead Lake,59.7
+2023-03-26,Central,Flathead Lake,63.3
+2023-03-27,Central,Flathead Lake,63.3
+2023-03-28,Central,Flathead Lake,68.5
+2023-03-29,Central,Flathead Lake,67.4
+2023-03-30,Central,Flathead Lake,66.4
+2023-03-31,Central,Flathead Lake,68.2
+2023-04-01,Central,Flathead Lake,67.0
+2023-04-02,Central,Flathead Lake,67.3
+2023-04-03,Central,Flathead Lake,66.2
+2023-04-04,Central,Flathead Lake,65.0
+2023-04-05,Central,Flathead Lake,63.9
+2023-04-06,Central,Flathead Lake,62.8
+2023-04-07,Central,Flathead Lake,61.7
+2023-04-08,Central,Flathead Lake,60.5
+2023-04-09,Central,Flathead Lake,62.1
+2023-04-10,Central,Flathead Lake,65.1
+2023-04-11,Central,Flathead Lake,64.0
+2023-04-12,Central,Flathead Lake,62.9
+2023-04-13,Central,Flathead Lake,61.7
+2023-04-14,Central,Flathead Lake,60.5
+2023-04-15,Central,Flathead Lake,59.2
+2023-04-16,Central,Flathead Lake,57.9
+2023-04-17,Central,Flathead Lake,56.8
+2023-04-18,Central,Flathead Lake,55.7
+2023-04-19,Central,Flathead Lake,54.6
+2023-04-20,Central,Flathead Lake,55.4
+2023-04-21,Central,Flathead Lake,54.2
+2023-04-22,Central,Flathead Lake,53.1
+2023-04-23,Central,Flathead Lake,51.9
+2023-04-24,Central,Flathead Lake,50.8
+2023-04-25,Central,Flathead Lake,49.9
+2023-04-26,Central,Flathead Lake,48.9
+2023-04-27,Central,Flathead Lake,47.9
+2023-04-28,Central,Flathead Lake,46.8
+2023-04-29,Central,Flathead Lake,45.7
+2023-04-30,Central,Flathead Lake,44.7
+2023-05-01,Central,Flathead Lake,43.8
+2023-05-02,Central,Flathead Lake,42.8
+2023-05-03,Central,Flathead Lake,41.8
+2023-05-04,Central,Flathead Lake,41.4
+2023-05-05,Central,Flathead Lake,40.4
+2023-05-06,Central,Flathead Lake,42.2
+2023-05-07,Central,Flathead Lake,41.1
+2023-05-08,Central,Flathead Lake,40.2
+2023-05-09,Central,Flathead Lake,40.6
+2023-05-10,Central,Flathead Lake,44.0
+2023-05-11,Central,Flathead Lake,43.1
+2023-05-12,Central,Flathead Lake,42.2
+2023-05-13,Central,Flathead Lake,41.2
+2023-05-14,Central,Flathead Lake,40.1
+2023-05-15,Central,Flathead Lake,39.1
+2023-05-16,Central,Flathead Lake,38.1
+2023-05-17,Central,Flathead Lake,38.6
+2023-05-18,Central,Flathead Lake,37.6
+2023-05-19,Central,Flathead Lake,36.6
+2023-05-20,Central,Flathead Lake,35.5
+2023-05-21,Central,Flathead Lake,35.1
+2023-05-22,Central,Flathead Lake,34.2
+2023-05-23,Central,Flathead Lake,33.2
+2023-05-24,Central,Flathead Lake,32.2
+2023-05-25,Central,Flathead Lake,31.3
+2023-05-26,Central,Flathead Lake,30.4
+2023-05-27,Central,Flathead Lake,29.5
+2023-05-28,Central,Flathead Lake,28.5
+2023-05-29,Central,Flathead Lake,27.6
+2023-05-30,Central,Flathead Lake,26.8
+2023-05-31,Central,Flathead Lake,26.5
+2023-06-01,Central,Flathead Lake,25.6
+2023-06-02,Central,Flathead Lake,24.7
+2023-06-03,Central,Flathead Lake,31.3
+2023-06-04,Central,Flathead Lake,30.2
+2023-06-05,Central,Flathead Lake,30.2
+2023-06-06,Central,Flathead Lake,29.1
+2023-06-07,Central,Flathead Lake,28.2
+2023-06-08,Central,Flathead Lake,27.2
+2023-06-09,Central,Flathead Lake,26.2
+2023-06-10,Central,Flathead Lake,25.2
+2023-06-11,Central,Flathead Lake,25.7
+2023-06-12,Central,Flathead Lake,24.8
+2023-06-13,Central,Flathead Lake,24.1
+2023-06-14,Central,Flathead Lake,27.7
+2023-06-15,Central,Flathead Lake,26.7
+2023-06-16,Central,Flathead Lake,25.7
+2023-06-17,Central,Flathead Lake,24.6
+2023-06-18,Central,Flathead Lake,23.6
+2023-06-19,Central,Flathead Lake,22.8
+2023-06-20,Central,Flathead Lake,21.9
+2023-06-21,Central,Flathead Lake,21.0
+2023-06-22,Central,Flathead Lake,20.1
+2023-06-23,Central,Flathead Lake,19.1
+2023-06-24,Central,Flathead Lake,18.1
+2023-06-25,Central,Flathead Lake,17.3
+2023-06-26,Central,Flathead Lake,17.3
+2023-06-27,Central,Flathead Lake,16.5
+2023-06-28,Central,Flathead Lake,15.7
+2023-06-29,Central,Flathead Lake,14.9
+2023-06-30,Central,Flathead Lake,14.1
+2023-07-01,Central,Flathead Lake,13.2
+2023-07-02,Central,Flathead Lake,12.2
+2023-07-03,Central,Flathead Lake,11.4
+2023-07-04,Central,Flathead Lake,10.6
+2023-07-05,Central,Flathead Lake,9.8
+2023-07-06,Central,Flathead Lake,9.0
+2023-07-07,Central,Flathead Lake,8.2
+2023-07-08,Central,Flathead Lake,7.5
+2023-07-09,Central,Flathead Lake,6.7
+2023-07-10,Central,Flathead Lake,6.0
+2023-07-11,Central,Flathead Lake,5.3
+2023-07-12,Central,Flathead Lake,4.7
+2023-07-13,Central,Flathead Lake,7.6
+2023-07-14,Central,Flathead Lake,6.9
+2023-07-15,Central,Flathead Lake,10.5
+2023-07-16,Central,Flathead Lake,10.1
+2023-07-17,Central,Flathead Lake,9.4
+2023-07-18,Central,Flathead Lake,8.7
+2023-07-19,Central,Flathead Lake,10.5
+2023-07-20,Central,Flathead Lake,9.8
+2023-07-21,Central,Flathead Lake,9.1
+2023-07-22,Central,Flathead Lake,8.2
+2023-07-23,Central,Flathead Lake,7.4
+2023-07-24,Central,Flathead Lake,14.9
+2023-07-25,Central,Flathead Lake,15.0
+2023-07-26,Central,Flathead Lake,18.2
+2023-07-27,Central,Flathead Lake,23.4
+2023-07-28,Central,Flathead Lake,22.5
+2023-07-29,Central,Flathead Lake,24.5
+2023-07-30,Central,Flathead Lake,23.5
+2023-07-31,Central,Flathead Lake,22.7
+2023-08-01,Central,Flathead Lake,21.9
+2023-08-02,Central,Flathead Lake,24.0
+2023-08-03,Central,Flathead Lake,23.1
+2023-08-04,Central,Flathead Lake,22.2
+2023-08-05,Central,Flathead Lake,21.3
+2023-08-06,Central,Flathead Lake,22.6
+2023-08-07,Central,Flathead Lake,30.0
+2023-08-08,Central,Flathead Lake,29.1
+2023-08-09,Central,Flathead Lake,28.2
+2023-08-10,Central,Flathead Lake,28.0
+2023-08-11,Central,Flathead Lake,27.1
+2023-08-12,Central,Flathead Lake,26.1
+2023-08-13,Central,Flathead Lake,25.2
+2023-08-14,Central,Flathead Lake,29.3
+2023-08-15,Central,Flathead Lake,28.4
+2023-08-16,Central,Flathead Lake,28.4
+2023-08-17,Central,Flathead Lake,27.5
+2023-08-18,Central,Flathead Lake,26.5
+2023-08-19,Central,Flathead Lake,27.5
+2023-08-20,Central,Flathead Lake,28.1
+2023-08-21,Central,Flathead Lake,27.2
+2023-08-22,Central,Flathead Lake,26.3
+2023-08-23,Central,Flathead Lake,25.4
+2023-08-24,Central,Flathead Lake,24.6
+2023-08-25,Central,Flathead Lake,23.7
+2023-08-26,Central,Flathead Lake,22.8
+2023-08-27,Central,Flathead Lake,21.9
+2023-08-28,Central,Flathead Lake,23.5
+2023-08-29,Central,Flathead Lake,28.5
+2023-08-30,Central,Flathead Lake,27.6
+2023-08-31,Central,Flathead Lake,26.8
+2023-09-01,Central,Flathead Lake,27.0
+2023-09-02,Central,Flathead Lake,26.1
+2023-09-03,Central,Flathead Lake,25.2
+2023-09-04,Central,Flathead Lake,24.4
+2023-09-05,Central,Flathead Lake,23.5
+2023-09-06,Central,Flathead Lake,22.8
+2023-09-07,Central,Flathead Lake,38.7
+2023-09-08,Central,Flathead Lake,37.6
+2023-09-09,Central,Flathead Lake,36.4
+2023-09-10,Central,Flathead Lake,35.2
+2023-09-11,Central,Flathead Lake,34.2
+2023-09-12,Central,Flathead Lake,36.4
+2023-09-13,Central,Flathead Lake,36.2
+2023-09-14,Central,Flathead Lake,35.2
+2023-09-15,Central,Flathead Lake,34.3
+2023-09-16,Central,Flathead Lake,33.9
+2023-09-17,Central,Flathead Lake,34.1
+2023-09-18,Central,Flathead Lake,33.2
+2023-09-19,Central,Flathead Lake,36.5
+2023-09-20,Central,Flathead Lake,35.6
+2023-09-21,Central,Flathead Lake,37.0
+2023-09-22,Central,Flathead Lake,38.1
+2023-09-23,Central,Flathead Lake,37.1
+2023-09-24,Central,Flathead Lake,36.8
+2023-09-25,Central,Flathead Lake,36.7
+2023-09-26,Central,Flathead Lake,41.7
+2023-09-27,Central,Flathead Lake,41.7
+2023-09-28,Central,Flathead Lake,42.4
+2023-09-29,Central,Flathead Lake,43.2
+2023-09-30,Central,Flathead Lake,43.4
+2023-10-01,Central,Flathead Lake,45.8
+2023-10-02,Central,Flathead Lake,44.8
+2023-10-03,Central,Flathead Lake,43.8
+2023-10-04,Central,Flathead Lake,44.2
+2023-10-05,Central,Flathead Lake,45.2
+2023-10-06,Central,Flathead Lake,44.2
+2023-10-07,Central,Flathead Lake,43.1
+2023-10-08,Central,Flathead Lake,42.2
+2023-10-09,Central,Flathead Lake,46.3
+2023-10-10,Central,Flathead Lake,52.0
+2023-10-11,Central,Flathead Lake,57.3
+2023-10-12,Central,Flathead Lake,58.0
+2023-10-13,Central,Flathead Lake,56.9
+2023-10-14,Central,Flathead Lake,57.7
+2023-10-15,Central,Flathead Lake,58.6
+2023-10-16,Central,Flathead Lake,59.4
+2023-10-17,Central,Flathead Lake,58.3
+2023-10-18,Central,Flathead Lake,62.8
+2023-10-19,Central,Flathead Lake,61.7
+2023-10-20,Central,Flathead Lake,61.2
+2023-10-21,Central,Flathead Lake,60.0
+2023-10-22,Central,Flathead Lake,61.4
+2023-10-23,Central,Flathead Lake,60.4
+2023-10-24,Central,Flathead Lake,59.4
+2023-10-25,Central,Flathead Lake,58.4
+2023-10-26,Central,Flathead Lake,57.4
+2023-10-27,Central,Flathead Lake,56.4
+2023-10-28,Central,Flathead Lake,55.3
+2023-10-29,Central,Flathead Lake,54.3
+2023-10-30,Central,Flathead Lake,54.8
+2023-10-31,Central,Flathead Lake,53.9
+2023-11-01,Central,Flathead Lake,53.0
+2023-11-02,Central,Flathead Lake,52.1
+2023-11-03,Central,Flathead Lake,53.5
+2023-11-04,Central,Flathead Lake,54.3
+2023-11-05,Central,Flathead Lake,53.4
+2023-11-06,Central,Flathead Lake,54.3
+2023-11-07,Central,Flathead Lake,56.2
+2023-11-08,Central,Flathead Lake,56.1
+2023-11-09,Central,Flathead Lake,60.5
+2023-11-10,Central,Flathead Lake,60.0
+2023-11-11,Central,Flathead Lake,62.4
+2023-11-12,Central,Flathead Lake,64.2
+2023-11-13,Central,Flathead Lake,66.3
+2023-11-14,Central,Flathead Lake,65.7
+2023-11-15,Central,Flathead Lake,64.8
+2023-11-16,Central,Flathead Lake,68.3
+2023-11-17,Central,Flathead Lake,67.2
+2023-11-18,Central,Flathead Lake,66.1
+2023-11-19,Central,Flathead Lake,69.3
+2023-11-20,Central,Flathead Lake,70.8
+2023-11-21,Central,Flathead Lake,69.7
+2023-11-22,Central,Flathead Lake,68.6
+2023-11-23,Central,Flathead Lake,67.6
+2023-11-24,Central,Flathead Lake,66.5
+2023-11-25,Central,Flathead Lake,65.4
+2023-11-26,Central,Flathead Lake,64.4
+2023-11-27,Central,Flathead Lake,64.8
+2023-11-28,Central,Flathead Lake,63.8
+2023-11-29,Central,Flathead Lake,65.2
+2023-11-30,Central,Flathead Lake,64.2
+2023-12-01,Central,Flathead Lake,63.3
+2023-12-02,Central,Flathead Lake,65.5
+2023-12-03,Central,Flathead Lake,64.5
+2023-12-04,Central,Flathead Lake,65.9
+2023-12-05,Central,Flathead Lake,64.9
+2023-12-06,Central,Flathead Lake,65.5
+2023-12-07,Central,Flathead Lake,64.6
+2023-12-08,Central,Flathead Lake,68.6
+2023-12-09,Central,Flathead Lake,67.5
+2023-12-10,Central,Flathead Lake,66.4
+2023-12-11,Central,Flathead Lake,65.4
+2023-12-12,Central,Flathead Lake,64.6
+2023-12-13,Central,Flathead Lake,63.7
+2023-12-14,Central,Flathead Lake,62.9
+2023-12-15,Central,Flathead Lake,62.6
+2023-12-16,Central,Flathead Lake,61.7
+2023-12-17,Central,Flathead Lake,61.3
+2023-12-18,Central,Flathead Lake,60.6
+2023-12-19,Central,Flathead Lake,62.5
+2023-12-20,Central,Flathead Lake,61.7
+2023-12-21,Central,Flathead Lake,60.9
+2023-12-22,Central,Flathead Lake,61.3
+2023-12-23,Central,Flathead Lake,60.4
+2023-12-24,Central,Flathead Lake,59.5
+2023-12-25,Central,Flathead Lake,58.7
+2023-12-26,Central,Flathead Lake,58.0
+2023-12-27,Central,Flathead Lake,57.1
+2023-12-28,Central,Flathead Lake,56.4
+2023-12-29,Central,Flathead Lake,56.9
+2023-12-30,Central,Flathead Lake,58.9
+2023-12-31,Central,Flathead Lake,61.4
+2023-01-01,East,Lake Mohave,59.9
+2023-01-02,East,Lake Mohave,59.1
+2023-01-03,East,Lake Mohave,58.3
+2023-01-04,East,Lake Mohave,57.6
+2023-01-05,East,Lake Mohave,56.9
+2023-01-06,East,Lake Mohave,56.2
+2023-01-07,East,Lake Mohave,55.4
+2023-01-08,East,Lake Mohave,54.7
+2023-01-09,East,Lake Mohave,54.0
+2023-01-10,East,Lake Mohave,53.3
+2023-01-11,East,Lake Mohave,52.6
+2023-01-12,East,Lake Mohave,52.0
+2023-01-13,East,Lake Mohave,51.3
+2023-01-14,East,Lake Mohave,50.6
+2023-01-15,East,Lake Mohave,49.9
+2023-01-16,East,Lake Mohave,49.3
+2023-01-17,East,Lake Mohave,48.7
+2023-01-18,East,Lake Mohave,50.4
+2023-01-19,East,Lake Mohave,49.8
+2023-01-20,East,Lake Mohave,50.4
+2023-01-21,East,Lake Mohave,51.4
+2023-01-22,East,Lake Mohave,50.7
+2023-01-23,East,Lake Mohave,50.0
+2023-01-24,East,Lake Mohave,49.5
+2023-01-25,East,Lake Mohave,48.9
+2023-01-26,East,Lake Mohave,54.9
+2023-01-27,East,Lake Mohave,54.2
+2023-01-28,East,Lake Mohave,55.4
+2023-01-29,East,Lake Mohave,56.2
+2023-01-30,East,Lake Mohave,55.5
+2023-01-31,East,Lake Mohave,54.8
+2023-02-01,East,Lake Mohave,54.1
+2023-02-02,East,Lake Mohave,53.4
+2023-02-03,East,Lake Mohave,52.7
+2023-02-04,East,Lake Mohave,56.1
+2023-02-05,East,Lake Mohave,55.3
+2023-02-06,East,Lake Mohave,54.7
+2023-02-07,East,Lake Mohave,54.7
+2023-02-08,East,Lake Mohave,54.4
+2023-02-09,East,Lake Mohave,53.8
+2023-02-10,East,Lake Mohave,53.7
+2023-02-11,East,Lake Mohave,53.0
+2023-02-12,East,Lake Mohave,52.3
+2023-02-13,East,Lake Mohave,53.2
+2023-02-14,East,Lake Mohave,52.5
+2023-02-15,East,Lake Mohave,51.9
+2023-02-16,East,Lake Mohave,51.2
+2023-02-17,East,Lake Mohave,50.5
+2023-02-18,East,Lake Mohave,49.7
+2023-02-19,East,Lake Mohave,49.0
+2023-02-20,East,Lake Mohave,52.0
+2023-02-21,East,Lake Mohave,51.3
+2023-02-22,East,Lake Mohave,51.8
+2023-02-23,East,Lake Mohave,51.1
+2023-02-24,East,Lake Mohave,50.4
+2023-02-25,East,Lake Mohave,49.8
+2023-02-26,East,Lake Mohave,49.0
+2023-02-27,East,Lake Mohave,49.6
+2023-02-28,East,Lake Mohave,53.5
+2023-03-01,East,Lake Mohave,53.0
+2023-03-02,East,Lake Mohave,52.3
+2023-03-03,East,Lake Mohave,52.0
+2023-03-04,East,Lake Mohave,53.4
+2023-03-05,East,Lake Mohave,53.7
+2023-03-06,East,Lake Mohave,52.9
+2023-03-07,East,Lake Mohave,52.1
+2023-03-08,East,Lake Mohave,51.3
+2023-03-09,East,Lake Mohave,50.5
+2023-03-10,East,Lake Mohave,49.7
+2023-03-11,East,Lake Mohave,48.9
+2023-03-12,East,Lake Mohave,48.1
+2023-03-13,East,Lake Mohave,47.4
+2023-03-14,East,Lake Mohave,46.7
+2023-03-15,East,Lake Mohave,45.9
+2023-03-16,East,Lake Mohave,45.2
+2023-03-17,East,Lake Mohave,45.5
+2023-03-18,East,Lake Mohave,47.6
+2023-03-19,East,Lake Mohave,46.7
+2023-03-20,East,Lake Mohave,45.9
+2023-03-21,East,Lake Mohave,47.6
+2023-03-22,East,Lake Mohave,46.9
+2023-03-23,East,Lake Mohave,46.1
+2023-03-24,East,Lake Mohave,45.4
+2023-03-25,East,Lake Mohave,47.2
+2023-03-26,East,Lake Mohave,48.8
+2023-03-27,East,Lake Mohave,47.9
+2023-03-28,East,Lake Mohave,47.1
+2023-03-29,East,Lake Mohave,46.4
+2023-03-30,East,Lake Mohave,45.5
+2023-03-31,East,Lake Mohave,44.8
+2023-04-01,East,Lake Mohave,46.5
+2023-04-02,East,Lake Mohave,48.6
+2023-04-03,East,Lake Mohave,49.2
+2023-04-04,East,Lake Mohave,48.3
+2023-04-05,East,Lake Mohave,47.5
+2023-04-06,East,Lake Mohave,48.8
+2023-04-07,East,Lake Mohave,47.9
+2023-04-08,East,Lake Mohave,50.9
+2023-04-09,East,Lake Mohave,52.6
+2023-04-10,East,Lake Mohave,52.8
+2023-04-11,East,Lake Mohave,55.2
+2023-04-12,East,Lake Mohave,54.2
+2023-04-13,East,Lake Mohave,55.3
+2023-04-14,East,Lake Mohave,54.3
+2023-04-15,East,Lake Mohave,53.2
+2023-04-16,East,Lake Mohave,53.5
+2023-04-17,East,Lake Mohave,54.0
+2023-04-18,East,Lake Mohave,53.0
+2023-04-19,East,Lake Mohave,56.9
+2023-04-20,East,Lake Mohave,55.8
+2023-04-21,East,Lake Mohave,58.6
+2023-04-22,East,Lake Mohave,57.3
+2023-04-23,East,Lake Mohave,56.2
+2023-04-24,East,Lake Mohave,58.6
+2023-04-25,East,Lake Mohave,58.1
+2023-04-26,East,Lake Mohave,57.1
+2023-04-27,East,Lake Mohave,58.4
+2023-04-28,East,Lake Mohave,58.7
+2023-04-29,East,Lake Mohave,58.8
+2023-04-30,East,Lake Mohave,58.1
+2023-05-01,East,Lake Mohave,57.0
+2023-05-02,East,Lake Mohave,55.9
+2023-05-03,East,Lake Mohave,59.6
+2023-05-04,East,Lake Mohave,58.4
+2023-05-05,East,Lake Mohave,58.8
+2023-05-06,East,Lake Mohave,57.6
+2023-05-07,East,Lake Mohave,56.2
+2023-05-08,East,Lake Mohave,55.0
+2023-05-09,East,Lake Mohave,54.0
+2023-05-10,East,Lake Mohave,56.0
+2023-05-11,East,Lake Mohave,54.8
+2023-05-12,East,Lake Mohave,53.6
+2023-05-13,East,Lake Mohave,54.4
+2023-05-14,East,Lake Mohave,54.4
+2023-05-15,East,Lake Mohave,53.2
+2023-05-16,East,Lake Mohave,54.6
+2023-05-17,East,Lake Mohave,56.0
+2023-05-18,East,Lake Mohave,59.3
+2023-05-19,East,Lake Mohave,60.9
+2023-05-20,East,Lake Mohave,60.6
+2023-05-21,East,Lake Mohave,59.2
+2023-05-22,East,Lake Mohave,57.9
+2023-05-23,East,Lake Mohave,56.6
+2023-05-24,East,Lake Mohave,55.4
+2023-05-25,East,Lake Mohave,58.9
+2023-05-26,East,Lake Mohave,61.0
+2023-05-27,East,Lake Mohave,59.6
+2023-05-28,East,Lake Mohave,60.9
+2023-05-29,East,Lake Mohave,59.5
+2023-05-30,East,Lake Mohave,58.2
+2023-05-31,East,Lake Mohave,59.1
+2023-06-01,East,Lake Mohave,68.2
+2023-06-02,East,Lake Mohave,69.9
+2023-06-03,East,Lake Mohave,70.9
+2023-06-04,East,Lake Mohave,70.9
+2023-06-05,East,Lake Mohave,70.4
+2023-06-06,East,Lake Mohave,68.9
+2023-06-07,East,Lake Mohave,67.3
+2023-06-08,East,Lake Mohave,65.9
+2023-06-09,East,Lake Mohave,77.8
+2023-06-10,East,Lake Mohave,77.3
+2023-06-11,East,Lake Mohave,76.4
+2023-06-12,East,Lake Mohave,76.3
+2023-06-13,East,Lake Mohave,74.7
+2023-06-14,East,Lake Mohave,74.1
+2023-06-15,East,Lake Mohave,75.2
+2023-06-16,East,Lake Mohave,73.6
+2023-06-17,East,Lake Mohave,75.8
+2023-06-18,East,Lake Mohave,75.4
+2023-06-19,East,Lake Mohave,79.8
+2023-06-20,East,Lake Mohave,78.0
+2023-06-21,East,Lake Mohave,76.4
+2023-06-22,East,Lake Mohave,75.7
+2023-06-23,East,Lake Mohave,74.0
+2023-06-24,East,Lake Mohave,72.2
+2023-06-25,East,Lake Mohave,70.4
+2023-06-26,East,Lake Mohave,72.6
+2023-06-27,East,Lake Mohave,80.8
+2023-06-28,East,Lake Mohave,79.1
+2023-06-29,East,Lake Mohave,79.3
+2023-06-30,East,Lake Mohave,77.5
+2023-07-01,East,Lake Mohave,75.8
+2023-07-02,East,Lake Mohave,74.9
+2023-07-03,East,Lake Mohave,73.1
+2023-07-04,East,Lake Mohave,71.5
+2023-07-05,East,Lake Mohave,69.9
+2023-07-06,East,Lake Mohave,68.2
+2023-07-07,East,Lake Mohave,66.6
+2023-07-08,East,Lake Mohave,64.8
+2023-07-09,East,Lake Mohave,63.2
+2023-07-10,East,Lake Mohave,61.7
+2023-07-11,East,Lake Mohave,60.3
+2023-07-12,East,Lake Mohave,64.9
+2023-07-13,East,Lake Mohave,64.4
+2023-07-14,East,Lake Mohave,65.2
+2023-07-15,East,Lake Mohave,63.6
+2023-07-16,East,Lake Mohave,62.0
+2023-07-17,East,Lake Mohave,60.4
+2023-07-18,East,Lake Mohave,59.6
+2023-07-19,East,Lake Mohave,58.1
+2023-07-20,East,Lake Mohave,56.6
+2023-07-21,East,Lake Mohave,58.5
+2023-07-22,East,Lake Mohave,57.0
+2023-07-23,East,Lake Mohave,55.5
+2023-07-24,East,Lake Mohave,54.0
+2023-07-25,East,Lake Mohave,53.4
+2023-07-26,East,Lake Mohave,52.0
+2023-07-27,East,Lake Mohave,50.6
+2023-07-28,East,Lake Mohave,49.3
+2023-07-29,East,Lake Mohave,47.9
+2023-07-30,East,Lake Mohave,46.5
+2023-07-31,East,Lake Mohave,46.0
+2023-08-01,East,Lake Mohave,44.7
+2023-08-02,East,Lake Mohave,43.4
+2023-08-03,East,Lake Mohave,42.2
+2023-08-04,East,Lake Mohave,46.2
+2023-08-05,East,Lake Mohave,44.9
+2023-08-06,East,Lake Mohave,43.6
+2023-08-07,East,Lake Mohave,45.9
+2023-08-08,East,Lake Mohave,44.6
+2023-08-09,East,Lake Mohave,43.4
+2023-08-10,East,Lake Mohave,42.2
+2023-08-11,East,Lake Mohave,41.0
+2023-08-12,East,Lake Mohave,40.3
+2023-08-13,East,Lake Mohave,39.1
+2023-08-14,East,Lake Mohave,37.9
+2023-08-15,East,Lake Mohave,36.8
+2023-08-16,East,Lake Mohave,35.7
+2023-08-17,East,Lake Mohave,34.7
+2023-08-18,East,Lake Mohave,38.6
+2023-08-19,East,Lake Mohave,40.7
+2023-08-20,East,Lake Mohave,39.4
+2023-08-21,East,Lake Mohave,38.3
+2023-08-22,East,Lake Mohave,37.3
+2023-08-23,East,Lake Mohave,37.7
+2023-08-24,East,Lake Mohave,36.6
+2023-08-25,East,Lake Mohave,35.6
+2023-08-26,East,Lake Mohave,40.6
+2023-08-27,East,Lake Mohave,39.5
+2023-08-28,East,Lake Mohave,38.5
+2023-08-29,East,Lake Mohave,40.9
+2023-08-30,East,Lake Mohave,39.9
+2023-08-31,East,Lake Mohave,49.4
+2023-09-01,East,Lake Mohave,48.2
+2023-09-02,East,Lake Mohave,47.0
+2023-09-03,East,Lake Mohave,45.8
+2023-09-04,East,Lake Mohave,44.8
+2023-09-05,East,Lake Mohave,43.6
+2023-09-06,East,Lake Mohave,42.5
+2023-09-07,East,Lake Mohave,44.4
+2023-09-08,East,Lake Mohave,44.8
+2023-09-09,East,Lake Mohave,57.3
+2023-09-10,East,Lake Mohave,56.0
+2023-09-11,East,Lake Mohave,54.7
+2023-09-12,East,Lake Mohave,53.5
+2023-09-13,East,Lake Mohave,52.3
+2023-09-14,East,Lake Mohave,51.0
+2023-09-15,East,Lake Mohave,49.8
+2023-09-16,East,Lake Mohave,48.5
+2023-09-17,East,Lake Mohave,47.3
+2023-09-18,East,Lake Mohave,46.8
+2023-09-19,East,Lake Mohave,45.6
+2023-09-20,East,Lake Mohave,44.6
+2023-09-21,East,Lake Mohave,43.5
+2023-09-22,East,Lake Mohave,42.5
+2023-09-23,East,Lake Mohave,46.9
+2023-09-24,East,Lake Mohave,45.7
+2023-09-25,East,Lake Mohave,44.6
+2023-09-26,East,Lake Mohave,43.6
+2023-09-27,East,Lake Mohave,42.6
+2023-09-28,East,Lake Mohave,45.1
+2023-09-29,East,Lake Mohave,44.1
+2023-09-30,East,Lake Mohave,44.8
+2023-10-01,East,Lake Mohave,44.1
+2023-10-02,East,Lake Mohave,47.2
+2023-10-03,East,Lake Mohave,46.3
+2023-10-04,East,Lake Mohave,50.8
+2023-10-05,East,Lake Mohave,49.9
+2023-10-06,East,Lake Mohave,48.8
+2023-10-07,East,Lake Mohave,47.7
+2023-10-08,East,Lake Mohave,46.6
+2023-10-09,East,Lake Mohave,45.5
+2023-10-10,East,Lake Mohave,44.6
+2023-10-11,East,Lake Mohave,43.6
+2023-10-12,East,Lake Mohave,42.7
+2023-10-13,East,Lake Mohave,41.8
+2023-10-14,East,Lake Mohave,40.8
+2023-10-15,East,Lake Mohave,39.9
+2023-10-16,East,Lake Mohave,39.2
+2023-10-17,East,Lake Mohave,39.5
+2023-10-18,East,Lake Mohave,38.7
+2023-10-19,East,Lake Mohave,38.0
+2023-10-20,East,Lake Mohave,44.3
+2023-10-21,East,Lake Mohave,43.3
+2023-10-22,East,Lake Mohave,42.5
+2023-10-23,East,Lake Mohave,41.7
+2023-10-24,East,Lake Mohave,40.8
+2023-10-25,East,Lake Mohave,40.1
+2023-10-26,East,Lake Mohave,40.1
+2023-10-27,East,Lake Mohave,39.4
+2023-10-28,East,Lake Mohave,38.6
+2023-10-29,East,Lake Mohave,37.9
+2023-10-30,East,Lake Mohave,37.3
+2023-10-31,East,Lake Mohave,36.7
+2023-11-01,East,Lake Mohave,36.1
+2023-11-02,East,Lake Mohave,35.5
+2023-11-03,East,Lake Mohave,34.9
+2023-11-04,East,Lake Mohave,34.3
+2023-11-05,East,Lake Mohave,33.7
+2023-11-06,East,Lake Mohave,33.1
+2023-11-07,East,Lake Mohave,32.5
+2023-11-08,East,Lake Mohave,33.9
+2023-11-09,East,Lake Mohave,33.3
+2023-11-10,East,Lake Mohave,32.7
+2023-11-11,East,Lake Mohave,32.0
+2023-11-12,East,Lake Mohave,32.9
+2023-11-13,East,Lake Mohave,32.3
+2023-11-14,East,Lake Mohave,31.8
+2023-11-15,East,Lake Mohave,31.5
+2023-11-16,East,Lake Mohave,31.0
+2023-11-17,East,Lake Mohave,30.5
+2023-11-18,East,Lake Mohave,29.9
+2023-11-19,East,Lake Mohave,29.4
+2023-11-20,East,Lake Mohave,29.0
+2023-11-21,East,Lake Mohave,28.6
+2023-11-22,East,Lake Mohave,28.2
+2023-11-23,East,Lake Mohave,27.8
+2023-11-24,East,Lake Mohave,27.4
+2023-11-25,East,Lake Mohave,26.9
+2023-11-26,East,Lake Mohave,26.5
+2023-11-27,East,Lake Mohave,26.1
+2023-11-28,East,Lake Mohave,25.8
+2023-11-29,East,Lake Mohave,25.4
+2023-11-30,East,Lake Mohave,25.1
+2023-12-01,East,Lake Mohave,31.8
+2023-12-02,East,Lake Mohave,31.2
+2023-12-03,East,Lake Mohave,30.7
+2023-12-04,East,Lake Mohave,30.3
+2023-12-05,East,Lake Mohave,29.9
+2023-12-06,East,Lake Mohave,29.6
+2023-12-07,East,Lake Mohave,29.1
+2023-12-08,East,Lake Mohave,28.7
+2023-12-09,East,Lake Mohave,28.3
+2023-12-10,East,Lake Mohave,28.0
+2023-12-11,East,Lake Mohave,29.8
+2023-12-12,East,Lake Mohave,34.6
+2023-12-13,East,Lake Mohave,34.1
+2023-12-14,East,Lake Mohave,33.6
+2023-12-15,East,Lake Mohave,33.2
+2023-12-16,East,Lake Mohave,33.6
+2023-12-17,East,Lake Mohave,33.2
+2023-12-18,East,Lake Mohave,36.7
+2023-12-19,East,Lake Mohave,36.3
+2023-12-20,East,Lake Mohave,40.2
+2023-12-21,East,Lake Mohave,39.7
+2023-12-22,East,Lake Mohave,39.1
+2023-12-23,East,Lake Mohave,38.6
+2023-12-24,East,Lake Mohave,38.1
+2023-12-25,East,Lake Mohave,37.6
+2023-12-26,East,Lake Mohave,37.2
+2023-12-27,East,Lake Mohave,36.8
+2023-12-28,East,Lake Mohave,36.3
+2023-12-29,East,Lake Mohave,35.8
+2023-12-30,East,Lake Mohave,35.3
+2023-12-31,East,Lake Mohave,34.9
+2023-01-01,North,Fort Peck Lake,54.1
+2023-01-02,North,Fort Peck Lake,54.8
+2023-01-03,North,Fort Peck Lake,54.2
+2023-01-04,North,Fort Peck Lake,53.5
+2023-01-05,North,Fort Peck Lake,54.4
+2023-01-06,North,Fort Peck Lake,57.3
+2023-01-07,North,Fort Peck Lake,56.6
+2023-01-08,North,Fort Peck Lake,59.2
+2023-01-09,North,Fort Peck Lake,58.5
+2023-01-10,North,Fort Peck Lake,57.8
+2023-01-11,North,Fort Peck Lake,57.1
+2023-01-12,North,Fort Peck Lake,61.8
+2023-01-13,North,Fort Peck Lake,61.0
+2023-01-14,North,Fort Peck Lake,60.3
+2023-01-15,North,Fort Peck Lake,59.8
+2023-01-16,North,Fort Peck Lake,59.1
+2023-01-17,North,Fort Peck Lake,63.1
+2023-01-18,North,Fort Peck Lake,62.3
+2023-01-19,North,Fort Peck Lake,61.5
+2023-01-20,North,Fort Peck Lake,60.7
+2023-01-21,North,Fort Peck Lake,59.9
+2023-01-22,North,Fort Peck Lake,61.6
+2023-01-23,North,Fort Peck Lake,62.7
+2023-01-24,North,Fort Peck Lake,62.6
+2023-01-25,North,Fort Peck Lake,61.8
+2023-01-26,North,Fort Peck Lake,60.9
+2023-01-27,North,Fort Peck Lake,60.1
+2023-01-28,North,Fort Peck Lake,59.3
+2023-01-29,North,Fort Peck Lake,62.1
+2023-01-30,North,Fort Peck Lake,63.8
+2023-01-31,North,Fort Peck Lake,67.4
+2023-02-01,North,Fort Peck Lake,66.5
+2023-02-02,North,Fort Peck Lake,65.7
+2023-02-03,North,Fort Peck Lake,64.8
+2023-02-04,North,Fort Peck Lake,66.2
+2023-02-05,North,Fort Peck Lake,68.0
+2023-02-06,North,Fort Peck Lake,67.2
+2023-02-07,North,Fort Peck Lake,68.7
+2023-02-08,North,Fort Peck Lake,67.9
+2023-02-09,North,Fort Peck Lake,67.0
+2023-02-10,North,Fort Peck Lake,66.1
+2023-02-11,North,Fort Peck Lake,65.1
+2023-02-12,North,Fort Peck Lake,64.2
+2023-02-13,North,Fort Peck Lake,63.4
+2023-02-14,North,Fort Peck Lake,62.6
+2023-02-15,North,Fort Peck Lake,61.9
+2023-02-16,North,Fort Peck Lake,63.2
+2023-02-17,North,Fort Peck Lake,62.4
+2023-02-18,North,Fort Peck Lake,61.8
+2023-02-19,North,Fort Peck Lake,60.9
+2023-02-20,North,Fort Peck Lake,60.0
+2023-02-21,North,Fort Peck Lake,59.2
+2023-02-22,North,Fort Peck Lake,58.4
+2023-02-23,North,Fort Peck Lake,57.6
+2023-02-24,North,Fort Peck Lake,57.9
+2023-02-25,North,Fort Peck Lake,57.6
+2023-02-26,North,Fort Peck Lake,60.8
+2023-02-27,North,Fort Peck Lake,60.0
+2023-02-28,North,Fort Peck Lake,62.6
+2023-03-01,North,Fort Peck Lake,62.0
+2023-03-02,North,Fort Peck Lake,61.2
+2023-03-03,North,Fort Peck Lake,62.9
+2023-03-04,North,Fort Peck Lake,62.7
+2023-03-05,North,Fort Peck Lake,64.3
+2023-03-06,North,Fort Peck Lake,66.0
+2023-03-07,North,Fort Peck Lake,65.1
+2023-03-08,North,Fort Peck Lake,69.4
+2023-03-09,North,Fort Peck Lake,71.5
+2023-03-10,North,Fort Peck Lake,70.4
+2023-03-11,North,Fort Peck Lake,69.2
+2023-03-12,North,Fort Peck Lake,68.1
+2023-03-13,North,Fort Peck Lake,67.0
+2023-03-14,North,Fort Peck Lake,66.1
+2023-03-15,North,Fort Peck Lake,74.2
+2023-03-16,North,Fort Peck Lake,73.1
+2023-03-17,North,Fort Peck Lake,72.0
+2023-03-18,North,Fort Peck Lake,72.3
+2023-03-19,North,Fort Peck Lake,72.5
+2023-03-20,North,Fort Peck Lake,71.7
+2023-03-21,North,Fort Peck Lake,70.5
+2023-03-22,North,Fort Peck Lake,69.4
+2023-03-23,North,Fort Peck Lake,68.3
+2023-03-24,North,Fort Peck Lake,69.1
+2023-03-25,North,Fort Peck Lake,70.5
+2023-03-26,North,Fort Peck Lake,69.7
+2023-03-27,North,Fort Peck Lake,68.6
+2023-03-28,North,Fort Peck Lake,67.4
+2023-03-29,North,Fort Peck Lake,66.3
+2023-03-30,North,Fort Peck Lake,65.2
+2023-03-31,North,Fort Peck Lake,64.1
+2023-04-01,North,Fort Peck Lake,63.0
+2023-04-02,North,Fort Peck Lake,62.0
+2023-04-03,North,Fort Peck Lake,66.5
+2023-04-04,North,Fort Peck Lake,66.8
+2023-04-05,North,Fort Peck Lake,70.6
+2023-04-06,North,Fort Peck Lake,74.1
+2023-04-07,North,Fort Peck Lake,76.9
+2023-04-08,North,Fort Peck Lake,75.6
+2023-04-09,North,Fort Peck Lake,74.8
+2023-04-10,North,Fort Peck Lake,73.5
+2023-04-11,North,Fort Peck Lake,72.2
+2023-04-12,North,Fort Peck Lake,70.9
+2023-04-13,North,Fort Peck Lake,69.7
+2023-04-14,North,Fort Peck Lake,70.4
+2023-04-15,North,Fort Peck Lake,69.1
+2023-04-16,North,Fort Peck Lake,70.4
+2023-04-17,North,Fort Peck Lake,69.2
+2023-04-18,North,Fort Peck Lake,71.6
+2023-04-19,North,Fort Peck Lake,73.8
+2023-04-20,North,Fort Peck Lake,72.3
+2023-04-21,North,Fort Peck Lake,70.9
+2023-04-22,North,Fort Peck Lake,72.9
+2023-04-23,North,Fort Peck Lake,71.4
+2023-04-24,North,Fort Peck Lake,71.2
+2023-04-25,North,Fort Peck Lake,69.9
+2023-04-26,North,Fort Peck Lake,69.5
+2023-04-27,North,Fort Peck Lake,71.4
+2023-04-28,North,Fort Peck Lake,70.5
+2023-04-29,North,Fort Peck Lake,76.3
+2023-04-30,North,Fort Peck Lake,81.0
+2023-05-01,North,Fort Peck Lake,82.9
+2023-05-02,North,Fort Peck Lake,86.2
+2023-05-03,North,Fort Peck Lake,89.2
+2023-05-04,North,Fort Peck Lake,87.6
+2023-05-05,North,Fort Peck Lake,88.0
+2023-05-06,North,Fort Peck Lake,86.2
+2023-05-07,North,Fort Peck Lake,84.4
+2023-05-08,North,Fort Peck Lake,83.8
+2023-05-09,North,Fort Peck Lake,82.3
+2023-05-10,North,Fort Peck Lake,86.0
+2023-05-11,North,Fort Peck Lake,89.1
+2023-05-12,North,Fort Peck Lake,87.4
+2023-05-13,North,Fort Peck Lake,85.6
+2023-05-14,North,Fort Peck Lake,83.9
+2023-05-15,North,Fort Peck Lake,82.9
+2023-05-16,North,Fort Peck Lake,81.4
+2023-05-17,North,Fort Peck Lake,84.0
+2023-05-18,North,Fort Peck Lake,85.9
+2023-05-19,North,Fort Peck Lake,88.2
+2023-05-20,North,Fort Peck Lake,86.4
+2023-05-21,North,Fort Peck Lake,86.8
+2023-05-22,North,Fort Peck Lake,85.1
+2023-05-23,North,Fort Peck Lake,83.4
+2023-05-24,North,Fort Peck Lake,81.8
+2023-05-25,North,Fort Peck Lake,80.1
+2023-05-26,North,Fort Peck Lake,78.5
+2023-05-27,North,Fort Peck Lake,79.7
+2023-05-28,North,Fort Peck Lake,79.4
+2023-05-29,North,Fort Peck Lake,77.8
+2023-05-30,North,Fort Peck Lake,79.6
+2023-05-31,North,Fort Peck Lake,90.1
+2023-06-01,North,Fort Peck Lake,89.6
+2023-06-02,North,Fort Peck Lake,94.3
+2023-06-03,North,Fort Peck Lake,99.1
+2023-06-04,North,Fort Peck Lake,100.0
+2023-06-05,North,Fort Peck Lake,98.1
+2023-06-06,North,Fort Peck Lake,98.4
+2023-06-07,North,Fort Peck Lake,96.3
+2023-06-08,North,Fort Peck Lake,94.4
+2023-06-09,North,Fort Peck Lake,94.9
+2023-06-10,North,Fort Peck Lake,92.8
+2023-06-11,North,Fort Peck Lake,90.8
+2023-06-12,North,Fort Peck Lake,88.9
+2023-06-13,North,Fort Peck Lake,88.4
+2023-06-14,North,Fort Peck Lake,91.9
+2023-06-15,North,Fort Peck Lake,99.4
+2023-06-16,North,Fort Peck Lake,97.5
+2023-06-17,North,Fort Peck Lake,95.4
+2023-06-18,North,Fort Peck Lake,93.4
+2023-06-19,North,Fort Peck Lake,91.6
+2023-06-20,North,Fort Peck Lake,89.7
+2023-06-21,North,Fort Peck Lake,87.8
+2023-06-22,North,Fort Peck Lake,86.3
+2023-06-23,North,Fort Peck Lake,84.5
+2023-06-24,North,Fort Peck Lake,83.8
+2023-06-25,North,Fort Peck Lake,82.2
+2023-06-26,North,Fort Peck Lake,80.4
+2023-06-27,North,Fort Peck Lake,78.6
+2023-06-28,North,Fort Peck Lake,79.8
+2023-06-29,North,Fort Peck Lake,78.1
+2023-06-30,North,Fort Peck Lake,79.5
+2023-07-01,North,Fort Peck Lake,86.5
+2023-07-02,North,Fort Peck Lake,86.8
+2023-07-03,North,Fort Peck Lake,84.9
+2023-07-04,North,Fort Peck Lake,83.0
+2023-07-05,North,Fort Peck Lake,81.5
+2023-07-06,North,Fort Peck Lake,80.4
+2023-07-07,North,Fort Peck Lake,81.2
+2023-07-08,North,Fort Peck Lake,82.8
+2023-07-09,North,Fort Peck Lake,80.8
+2023-07-10,North,Fort Peck Lake,78.9
+2023-07-11,North,Fort Peck Lake,77.1
+2023-07-12,North,Fort Peck Lake,75.3
+2023-07-13,North,Fort Peck Lake,73.7
+2023-07-14,North,Fort Peck Lake,73.5
+2023-07-15,North,Fort Peck Lake,74.5
+2023-07-16,North,Fort Peck Lake,72.7
+2023-07-17,North,Fort Peck Lake,71.0
+2023-07-18,North,Fort Peck Lake,69.3
+2023-07-19,North,Fort Peck Lake,67.6
+2023-07-20,North,Fort Peck Lake,66.0
+2023-07-21,North,Fort Peck Lake,64.3
+2023-07-22,North,Fort Peck Lake,62.6
+2023-07-23,North,Fort Peck Lake,61.9
+2023-07-24,North,Fort Peck Lake,61.5
+2023-07-25,North,Fort Peck Lake,62.0
+2023-07-26,North,Fort Peck Lake,64.2
+2023-07-27,North,Fort Peck Lake,62.6
+2023-07-28,North,Fort Peck Lake,61.1
+2023-07-29,North,Fort Peck Lake,59.5
+2023-07-30,North,Fort Peck Lake,58.1
+2023-07-31,North,Fort Peck Lake,60.1
+2023-08-01,North,Fort Peck Lake,58.6
+2023-08-02,North,Fort Peck Lake,57.3
+2023-08-03,North,Fort Peck Lake,60.6
+2023-08-04,North,Fort Peck Lake,59.1
+2023-08-05,North,Fort Peck Lake,57.5
+2023-08-06,North,Fort Peck Lake,56.0
+2023-08-07,North,Fort Peck Lake,54.5
+2023-08-08,North,Fort Peck Lake,53.2
+2023-08-09,North,Fort Peck Lake,51.9
+2023-08-10,North,Fort Peck Lake,57.8
+2023-08-11,North,Fort Peck Lake,56.4
+2023-08-12,North,Fort Peck Lake,55.0
+2023-08-13,North,Fort Peck Lake,57.4
+2023-08-14,North,Fort Peck Lake,56.0
+2023-08-15,North,Fort Peck Lake,54.6
+2023-08-16,North,Fort Peck Lake,53.3
+2023-08-17,North,Fort Peck Lake,53.2
+2023-08-18,North,Fort Peck Lake,51.9
+2023-08-19,North,Fort Peck Lake,51.9
+2023-08-20,North,Fort Peck Lake,52.6
+2023-08-21,North,Fort Peck Lake,54.6
+2023-08-22,North,Fort Peck Lake,53.3
+2023-08-23,North,Fort Peck Lake,52.0
+2023-08-24,North,Fort Peck Lake,50.7
+2023-08-25,North,Fort Peck Lake,49.4
+2023-08-26,North,Fort Peck Lake,48.1
+2023-08-27,North,Fort Peck Lake,46.8
+2023-08-28,North,Fort Peck Lake,45.7
+2023-08-29,North,Fort Peck Lake,44.6
+2023-08-30,North,Fort Peck Lake,44.3
+2023-08-31,North,Fort Peck Lake,43.1
+2023-09-01,North,Fort Peck Lake,41.9
+2023-09-02,North,Fort Peck Lake,40.7
+2023-09-03,North,Fort Peck Lake,39.5
+2023-09-04,North,Fort Peck Lake,38.5
+2023-09-05,North,Fort Peck Lake,37.5
+2023-09-06,North,Fort Peck Lake,36.5
+2023-09-07,North,Fort Peck Lake,35.6
+2023-09-08,North,Fort Peck Lake,34.6
+2023-09-09,North,Fort Peck Lake,35.9
+2023-09-10,North,Fort Peck Lake,34.9
+2023-09-11,North,Fort Peck Lake,36.9
+2023-09-12,North,Fort Peck Lake,36.0
+2023-09-13,North,Fort Peck Lake,35.1
+2023-09-14,North,Fort Peck Lake,37.5
+2023-09-15,North,Fort Peck Lake,38.2
+2023-09-16,North,Fort Peck Lake,37.2
+2023-09-17,North,Fort Peck Lake,37.8
+2023-09-18,North,Fort Peck Lake,37.0
+2023-09-19,North,Fort Peck Lake,36.0
+2023-09-20,North,Fort Peck Lake,35.1
+2023-09-21,North,Fort Peck Lake,34.2
+2023-09-22,North,Fort Peck Lake,33.3
+2023-09-23,North,Fort Peck Lake,32.4
+2023-09-24,North,Fort Peck Lake,34.3
+2023-09-25,North,Fort Peck Lake,33.4
+2023-09-26,North,Fort Peck Lake,32.6
+2023-09-27,North,Fort Peck Lake,31.7
+2023-09-28,North,Fort Peck Lake,30.9
+2023-09-29,North,Fort Peck Lake,30.2
+2023-09-30,North,Fort Peck Lake,29.3
+2023-10-01,North,Fort Peck Lake,28.5
+2023-10-02,North,Fort Peck Lake,27.7
+2023-10-03,North,Fort Peck Lake,27.0
+2023-10-04,North,Fort Peck Lake,30.9
+2023-10-05,North,Fort Peck Lake,30.2
+2023-10-06,North,Fort Peck Lake,30.0
+2023-10-07,North,Fort Peck Lake,29.2
+2023-10-08,North,Fort Peck Lake,29.1
+2023-10-09,North,Fort Peck Lake,28.4
+2023-10-10,North,Fort Peck Lake,27.7
+2023-10-11,North,Fort Peck Lake,27.0
+2023-10-12,North,Fort Peck Lake,26.4
+2023-10-13,North,Fort Peck Lake,28.8
+2023-10-14,North,Fort Peck Lake,28.1
+2023-10-15,North,Fort Peck Lake,27.2
+2023-10-16,North,Fort Peck Lake,26.6
+2023-10-17,North,Fort Peck Lake,26.0
+2023-10-18,North,Fort Peck Lake,25.4
+2023-10-19,North,Fort Peck Lake,24.9
+2023-10-20,North,Fort Peck Lake,24.3
+2023-10-21,North,Fort Peck Lake,23.7
+2023-10-22,North,Fort Peck Lake,23.1
+2023-10-23,North,Fort Peck Lake,22.6
+2023-10-24,North,Fort Peck Lake,23.2
+2023-10-25,North,Fort Peck Lake,22.7
+2023-10-26,North,Fort Peck Lake,22.2
+2023-10-27,North,Fort Peck Lake,21.7
+2023-10-28,North,Fort Peck Lake,21.1
+2023-10-29,North,Fort Peck Lake,20.6
+2023-10-30,North,Fort Peck Lake,31.9
+2023-10-31,North,Fort Peck Lake,32.1
+2023-11-01,North,Fort Peck Lake,31.9
+2023-11-02,North,Fort Peck Lake,31.4
+2023-11-03,North,Fort Peck Lake,31.3
+2023-11-04,North,Fort Peck Lake,30.7
+2023-11-05,North,Fort Peck Lake,30.1
+2023-11-06,North,Fort Peck Lake,29.6
+2023-11-07,North,Fort Peck Lake,29.1
+2023-11-08,North,Fort Peck Lake,28.6
+2023-11-09,North,Fort Peck Lake,32.8
+2023-11-10,North,Fort Peck Lake,32.3
+2023-11-11,North,Fort Peck Lake,32.8
+2023-11-12,North,Fort Peck Lake,36.5
+2023-11-13,North,Fort Peck Lake,36.0
+2023-11-14,North,Fort Peck Lake,38.2
+2023-11-15,North,Fort Peck Lake,37.6
+2023-11-16,North,Fort Peck Lake,37.0
+2023-11-17,North,Fort Peck Lake,36.4
+2023-11-18,North,Fort Peck Lake,35.8
+2023-11-19,North,Fort Peck Lake,35.3
+2023-11-20,North,Fort Peck Lake,34.8
+2023-11-21,North,Fort Peck Lake,34.3
+2023-11-22,North,Fort Peck Lake,33.8
+2023-11-23,North,Fort Peck Lake,33.3
+2023-11-24,North,Fort Peck Lake,32.7
+2023-11-25,North,Fort Peck Lake,32.2
+2023-11-26,North,Fort Peck Lake,32.8
+2023-11-27,North,Fort Peck Lake,32.4
+2023-11-28,North,Fort Peck Lake,31.9
+2023-11-29,North,Fort Peck Lake,31.6
+2023-11-30,North,Fort Peck Lake,31.1
+2023-12-01,North,Fort Peck Lake,30.7
+2023-12-02,North,Fort Peck Lake,30.2
+2023-12-03,North,Fort Peck Lake,29.7
+2023-12-04,North,Fort Peck Lake,29.3
+2023-12-05,North,Fort Peck Lake,29.0
+2023-12-06,North,Fort Peck Lake,32.9
+2023-12-07,North,Fort Peck Lake,35.6
+2023-12-08,North,Fort Peck Lake,35.0
+2023-12-09,North,Fort Peck Lake,34.5
+2023-12-10,North,Fort Peck Lake,34.0
+2023-12-11,North,Fort Peck Lake,33.6
+2023-12-12,North,Fort Peck Lake,33.2
+2023-12-13,North,Fort Peck Lake,32.9
+2023-12-14,North,Fort Peck Lake,36.4
+2023-12-15,North,Fort Peck Lake,41.0
+2023-12-16,North,Fort Peck Lake,41.6
+2023-12-17,North,Fort Peck Lake,40.9
+2023-12-18,North,Fort Peck Lake,40.4
+2023-12-19,North,Fort Peck Lake,39.9
+2023-12-20,North,Fort Peck Lake,39.4
+2023-12-21,North,Fort Peck Lake,38.9
+2023-12-22,North,Fort Peck Lake,38.4
+2023-12-23,North,Fort Peck Lake,37.9
+2023-12-24,North,Fort Peck Lake,37.3
+2023-12-25,North,Fort Peck Lake,36.9
+2023-12-26,North,Fort Peck Lake,36.4
+2023-12-27,North,Fort Peck Lake,36.0
+2023-12-28,North,Fort Peck Lake,35.6
+2023-12-29,North,Fort Peck Lake,35.2
+2023-12-30,North,Fort Peck Lake,34.7
+2023-12-31,North,Fort Peck Lake,34.3
+2023-01-01,South,Lake Powell,54.7
+2023-01-02,South,Lake Powell,54.0
+2023-01-03,South,Lake Powell,53.4
+2023-01-04,South,Lake Powell,53.2
+2023-01-05,South,Lake Powell,52.6
+2023-01-06,South,Lake Powell,52.0
+2023-01-07,South,Lake Powell,52.7
+2023-01-08,South,Lake Powell,52.1
+2023-01-09,South,Lake Powell,58.9
+2023-01-10,South,Lake Powell,58.2
+2023-01-11,South,Lake Powell,57.4
+2023-01-12,South,Lake Powell,56.7
+2023-01-13,South,Lake Powell,56.1
+2023-01-14,South,Lake Powell,59.3
+2023-01-15,South,Lake Powell,62.6
+2023-01-16,South,Lake Powell,61.9
+2023-01-17,South,Lake Powell,63.6
+2023-01-18,South,Lake Powell,62.9
+2023-01-19,South,Lake Powell,65.2
+2023-01-20,South,Lake Powell,64.7
+2023-01-21,South,Lake Powell,63.9
+2023-01-22,South,Lake Powell,63.0
+2023-01-23,South,Lake Powell,62.2
+2023-01-24,South,Lake Powell,61.5
+2023-01-25,South,Lake Powell,60.7
+2023-01-26,South,Lake Powell,59.9
+2023-01-27,South,Lake Powell,59.2
+2023-01-28,South,Lake Powell,60.7
+2023-01-29,South,Lake Powell,59.9
+2023-01-30,South,Lake Powell,59.1
+2023-01-31,South,Lake Powell,58.4
+2023-02-01,South,Lake Powell,57.6
+2023-02-02,South,Lake Powell,56.8
+2023-02-03,South,Lake Powell,56.2
+2023-02-04,South,Lake Powell,64.0
+2023-02-05,South,Lake Powell,63.1
+2023-02-06,South,Lake Powell,62.3
+2023-02-07,South,Lake Powell,68.3
+2023-02-08,South,Lake Powell,67.4
+2023-02-09,South,Lake Powell,68.2
+2023-02-10,South,Lake Powell,73.3
+2023-02-11,South,Lake Powell,72.2
+2023-02-12,South,Lake Powell,71.1
+2023-02-13,South,Lake Powell,70.2
+2023-02-14,South,Lake Powell,69.2
+2023-02-15,South,Lake Powell,68.3
+2023-02-16,South,Lake Powell,67.3
+2023-02-17,South,Lake Powell,66.4
+2023-02-18,South,Lake Powell,65.4
+2023-02-19,South,Lake Powell,69.2
+2023-02-20,South,Lake Powell,68.3
+2023-02-21,South,Lake Powell,69.1
+2023-02-22,South,Lake Powell,68.2
+2023-02-23,South,Lake Powell,67.3
+2023-02-24,South,Lake Powell,66.3
+2023-02-25,South,Lake Powell,65.3
+2023-02-26,South,Lake Powell,64.3
+2023-02-27,South,Lake Powell,67.4
+2023-02-28,South,Lake Powell,66.5
+2023-03-01,South,Lake Powell,65.5
+2023-03-02,South,Lake Powell,64.5
+2023-03-03,South,Lake Powell,63.4
+2023-03-04,South,Lake Powell,62.4
+2023-03-05,South,Lake Powell,62.1
+2023-03-06,South,Lake Powell,61.2
+2023-03-07,South,Lake Powell,60.3
+2023-03-08,South,Lake Powell,60.8
+2023-03-09,South,Lake Powell,59.9
+2023-03-10,South,Lake Powell,59.0
+2023-03-11,South,Lake Powell,58.0
+2023-03-12,South,Lake Powell,57.1
+2023-03-13,South,Lake Powell,59.8
+2023-03-14,South,Lake Powell,58.9
+2023-03-15,South,Lake Powell,58.0
+2023-03-16,South,Lake Powell,57.1
+2023-03-17,South,Lake Powell,56.2
+2023-03-18,South,Lake Powell,57.5
+2023-03-19,South,Lake Powell,56.5
+2023-03-20,South,Lake Powell,60.0
+2023-03-21,South,Lake Powell,59.0
+2023-03-22,South,Lake Powell,58.0
+2023-03-23,South,Lake Powell,57.1
+2023-03-24,South,Lake Powell,56.1
+2023-03-25,South,Lake Powell,55.1
+2023-03-26,South,Lake Powell,54.0
+2023-03-27,South,Lake Powell,53.1
+2023-03-28,South,Lake Powell,52.3
+2023-03-29,South,Lake Powell,51.4
+2023-03-30,South,Lake Powell,50.5
+2023-03-31,South,Lake Powell,49.5
+2023-04-01,South,Lake Powell,48.5
+2023-04-02,South,Lake Powell,47.6
+2023-04-03,South,Lake Powell,46.7
+2023-04-04,South,Lake Powell,45.9
+2023-04-05,South,Lake Powell,45.0
+2023-04-06,South,Lake Powell,44.1
+2023-04-07,South,Lake Powell,43.2
+2023-04-08,South,Lake Powell,42.3
+2023-04-09,South,Lake Powell,41.4
+2023-04-10,South,Lake Powell,40.6
+2023-04-11,South,Lake Powell,39.8
+2023-04-12,South,Lake Powell,39.0
+2023-04-13,South,Lake Powell,38.2
+2023-04-14,South,Lake Powell,37.4
+2023-04-15,South,Lake Powell,36.5
+2023-04-16,South,Lake Powell,35.6
+2023-04-17,South,Lake Powell,34.9
+2023-04-18,South,Lake Powell,35.4
+2023-04-19,South,Lake Powell,34.6
+2023-04-20,South,Lake Powell,33.8
+2023-04-21,South,Lake Powell,32.9
+2023-04-22,South,Lake Powell,32.1
+2023-04-23,South,Lake Powell,31.2
+2023-04-24,South,Lake Powell,30.5
+2023-04-25,South,Lake Powell,29.7
+2023-04-26,South,Lake Powell,29.2
+2023-04-27,South,Lake Powell,28.4
+2023-04-28,South,Lake Powell,27.6
+2023-04-29,South,Lake Powell,26.8
+2023-04-30,South,Lake Powell,26.0
+2023-05-01,South,Lake Powell,25.3
+2023-05-02,South,Lake Powell,24.6
+2023-05-03,South,Lake Powell,24.0
+2023-05-04,South,Lake Powell,25.7
+2023-05-05,South,Lake Powell,24.9
+2023-05-06,South,Lake Powell,24.1
+2023-05-07,South,Lake Powell,23.2
+2023-05-08,South,Lake Powell,22.5
+2023-05-09,South,Lake Powell,21.8
+2023-05-10,South,Lake Powell,21.1
+2023-05-11,South,Lake Powell,20.4
+2023-05-12,South,Lake Powell,19.6
+2023-05-13,South,Lake Powell,18.8
+2023-05-14,South,Lake Powell,18.1
+2023-05-15,South,Lake Powell,22.7
+2023-05-16,South,Lake Powell,21.9
+2023-05-17,South,Lake Powell,21.1
+2023-05-18,South,Lake Powell,20.4
+2023-05-19,South,Lake Powell,19.7
+2023-05-20,South,Lake Powell,18.8
+2023-05-21,South,Lake Powell,18.4
+2023-05-22,South,Lake Powell,17.9
+2023-05-23,South,Lake Powell,17.9
+2023-05-24,South,Lake Powell,17.2
+2023-05-25,South,Lake Powell,16.5
+2023-05-26,South,Lake Powell,15.7
+2023-05-27,South,Lake Powell,15.0
+2023-05-28,South,Lake Powell,14.2
+2023-05-29,South,Lake Powell,13.6
+2023-05-30,South,Lake Powell,13.0
+2023-05-31,South,Lake Powell,12.4
+2023-06-01,South,Lake Powell,13.6
+2023-06-02,South,Lake Powell,15.3
+2023-06-03,South,Lake Powell,14.4
+2023-06-04,South,Lake Powell,13.6
+2023-06-05,South,Lake Powell,13.0
+2023-06-06,South,Lake Powell,12.4
+2023-06-07,South,Lake Powell,11.7
+2023-06-08,South,Lake Powell,12.5
+2023-06-09,South,Lake Powell,11.8
+2023-06-10,South,Lake Powell,11.0
+2023-06-11,South,Lake Powell,10.4
+2023-06-12,South,Lake Powell,14.4
+2023-06-13,South,Lake Powell,13.7
+2023-06-14,South,Lake Powell,13.0
+2023-06-15,South,Lake Powell,12.3
+2023-06-16,South,Lake Powell,11.5
+2023-06-17,South,Lake Powell,10.7
+2023-06-18,South,Lake Powell,10.0
+2023-06-19,South,Lake Powell,12.8
+2023-06-20,South,Lake Powell,12.2
+2023-06-21,South,Lake Powell,12.4
+2023-06-22,South,Lake Powell,11.7
+2023-06-23,South,Lake Powell,11.0
+2023-06-24,South,Lake Powell,12.7
+2023-06-25,South,Lake Powell,16.6
+2023-06-26,South,Lake Powell,17.7
+2023-06-27,South,Lake Powell,18.8
+2023-06-28,South,Lake Powell,17.9
+2023-06-29,South,Lake Powell,17.2
+2023-06-30,South,Lake Powell,20.7
+2023-07-01,South,Lake Powell,19.6
+2023-07-02,South,Lake Powell,18.6
+2023-07-03,South,Lake Powell,17.8
+2023-07-04,South,Lake Powell,17.1
+2023-07-05,South,Lake Powell,19.7
+2023-07-06,South,Lake Powell,18.8
+2023-07-07,South,Lake Powell,17.9
+2023-07-08,South,Lake Powell,17.0
+2023-07-09,South,Lake Powell,16.1
+2023-07-10,South,Lake Powell,18.7
+2023-07-11,South,Lake Powell,17.9
+2023-07-12,South,Lake Powell,17.0
+2023-07-13,South,Lake Powell,16.2
+2023-07-14,South,Lake Powell,15.3
+2023-07-15,South,Lake Powell,14.3
+2023-07-16,South,Lake Powell,13.3
+2023-07-17,South,Lake Powell,12.5
+2023-07-18,South,Lake Powell,11.8
+2023-07-19,South,Lake Powell,11.2
+2023-07-20,South,Lake Powell,10.4
+2023-07-21,South,Lake Powell,9.6
+2023-07-22,South,Lake Powell,8.7
+2023-07-23,South,Lake Powell,8.8
+2023-07-24,South,Lake Powell,8.3
+2023-07-25,South,Lake Powell,12.7
+2023-07-26,South,Lake Powell,12.0
+2023-07-27,South,Lake Powell,12.9
+2023-07-28,South,Lake Powell,21.7
+2023-07-29,South,Lake Powell,20.5
+2023-07-30,South,Lake Powell,19.7
+2023-07-31,South,Lake Powell,18.8
+2023-08-01,South,Lake Powell,17.9
+2023-08-02,South,Lake Powell,17.3
+2023-08-03,South,Lake Powell,19.4
+2023-08-04,South,Lake Powell,20.8
+2023-08-05,South,Lake Powell,19.8
+2023-08-06,South,Lake Powell,18.9
+2023-08-07,South,Lake Powell,21.8
+2023-08-08,South,Lake Powell,20.9
+2023-08-09,South,Lake Powell,20.1
+2023-08-10,South,Lake Powell,21.1
+2023-08-11,South,Lake Powell,20.2
+2023-08-12,South,Lake Powell,20.0
+2023-08-13,South,Lake Powell,20.9
+2023-08-14,South,Lake Powell,20.2
+2023-08-15,South,Lake Powell,19.9
+2023-08-16,South,Lake Powell,19.1
+2023-08-17,South,Lake Powell,19.9
+2023-08-18,South,Lake Powell,20.2
+2023-08-19,South,Lake Powell,19.4
+2023-08-20,South,Lake Powell,22.3
+2023-08-21,South,Lake Powell,21.6
+2023-08-22,South,Lake Powell,20.7
+2023-08-23,South,Lake Powell,19.9
+2023-08-24,South,Lake Powell,19.1
+2023-08-25,South,Lake Powell,20.0
+2023-08-26,South,Lake Powell,19.3
+2023-08-27,South,Lake Powell,18.4
+2023-08-28,South,Lake Powell,19.5
+2023-08-29,South,Lake Powell,21.9
+2023-08-30,South,Lake Powell,21.2
+2023-08-31,South,Lake Powell,21.6
+2023-09-01,South,Lake Powell,25.4
+2023-09-02,South,Lake Powell,27.2
+2023-09-03,South,Lake Powell,28.2
+2023-09-04,South,Lake Powell,27.3
+2023-09-05,South,Lake Powell,26.5
+2023-09-06,South,Lake Powell,33.7
+2023-09-07,South,Lake Powell,37.1
+2023-09-08,South,Lake Powell,36.2
+2023-09-09,South,Lake Powell,35.5
+2023-09-10,South,Lake Powell,34.4
+2023-09-11,South,Lake Powell,33.5
+2023-09-12,South,Lake Powell,32.6
+2023-09-13,South,Lake Powell,32.0
+2023-09-14,South,Lake Powell,31.2
+2023-09-15,South,Lake Powell,34.9
+2023-09-16,South,Lake Powell,33.8
+2023-09-17,South,Lake Powell,32.7
+2023-09-18,South,Lake Powell,31.8
+2023-09-19,South,Lake Powell,31.1
+2023-09-20,South,Lake Powell,30.3
+2023-09-21,South,Lake Powell,30.5
+2023-09-22,South,Lake Powell,32.6
+2023-09-23,South,Lake Powell,31.6
+2023-09-24,South,Lake Powell,30.7
+2023-09-25,South,Lake Powell,33.3
+2023-09-26,South,Lake Powell,32.5
+2023-09-27,South,Lake Powell,31.7
+2023-09-28,South,Lake Powell,32.1
+2023-09-29,South,Lake Powell,35.2
+2023-09-30,South,Lake Powell,35.4
+2023-10-01,South,Lake Powell,39.6
+2023-10-02,South,Lake Powell,45.8
+2023-10-03,South,Lake Powell,47.5
+2023-10-04,South,Lake Powell,52.9
+2023-10-05,South,Lake Powell,52.5
+2023-10-06,South,Lake Powell,51.5
+2023-10-07,South,Lake Powell,52.6
+2023-10-08,South,Lake Powell,51.4
+2023-10-09,South,Lake Powell,50.4
+2023-10-10,South,Lake Powell,49.3
+2023-10-11,South,Lake Powell,48.3
+2023-10-12,South,Lake Powell,47.4
+2023-10-13,South,Lake Powell,55.8
+2023-10-14,South,Lake Powell,54.7
+2023-10-15,South,Lake Powell,56.7
+2023-10-16,South,Lake Powell,55.6
+2023-10-17,South,Lake Powell,60.0
+2023-10-18,South,Lake Powell,63.3
+2023-10-19,South,Lake Powell,65.1
+2023-10-20,South,Lake Powell,63.9
+2023-10-21,South,Lake Powell,65.3
+2023-10-22,South,Lake Powell,66.2
+2023-10-23,South,Lake Powell,65.9
+2023-10-24,South,Lake Powell,68.3
+2023-10-25,South,Lake Powell,67.2
+2023-10-26,South,Lake Powell,66.1
+2023-10-27,South,Lake Powell,69.6
+2023-10-28,South,Lake Powell,70.5
+2023-10-29,South,Lake Powell,71.3
+2023-10-30,South,Lake Powell,72.8
+2023-10-31,South,Lake Powell,71.5
+2023-11-01,South,Lake Powell,70.4
+2023-11-02,South,Lake Powell,77.6
+2023-11-03,South,Lake Powell,76.3
+2023-11-04,South,Lake Powell,77.9
+2023-11-05,South,Lake Powell,76.6
+2023-11-06,South,Lake Powell,75.3
+2023-11-07,South,Lake Powell,74.0
+2023-11-08,South,Lake Powell,72.8
+2023-11-09,South,Lake Powell,71.7
+2023-11-10,South,Lake Powell,73.8
+2023-11-11,South,Lake Powell,78.1
+2023-11-12,South,Lake Powell,78.7
+2023-11-13,South,Lake Powell,77.5
+2023-11-14,South,Lake Powell,76.2
+2023-11-15,South,Lake Powell,75.0
+2023-11-16,South,Lake Powell,74.0
+2023-11-17,South,Lake Powell,76.2
+2023-11-18,South,Lake Powell,74.9
+2023-11-19,South,Lake Powell,73.7
+2023-11-20,South,Lake Powell,74.5
+2023-11-21,South,Lake Powell,73.9
+2023-11-22,South,Lake Powell,75.6
+2023-11-23,South,Lake Powell,74.8
+2023-11-24,South,Lake Powell,73.6
+2023-11-25,South,Lake Powell,72.4
+2023-11-26,South,Lake Powell,71.3
+2023-11-27,South,Lake Powell,76.6
+2023-11-28,South,Lake Powell,75.4
+2023-11-29,South,Lake Powell,74.4
+2023-11-30,South,Lake Powell,78.1
+2023-12-01,South,Lake Powell,77.0
+2023-12-02,South,Lake Powell,80.0
+2023-12-03,South,Lake Powell,80.1
+2023-12-04,South,Lake Powell,84.0
+2023-12-05,South,Lake Powell,83.3
+2023-12-06,South,Lake Powell,82.1
+2023-12-07,South,Lake Powell,81.9
+2023-12-08,South,Lake Powell,82.0
+2023-12-09,South,Lake Powell,83.8
+2023-12-10,South,Lake Powell,84.9
+2023-12-11,South,Lake Powell,87.9
+2023-12-12,South,Lake Powell,92.3
+2023-12-13,South,Lake Powell,91.1
+2023-12-14,South,Lake Powell,95.9
+2023-12-15,South,Lake Powell,94.6
+2023-12-16,South,Lake Powell,100.0
+2023-12-17,South,Lake Powell,98.5
+2023-12-18,South,Lake Powell,97.2
+2023-12-19,South,Lake Powell,99.8
+2023-12-20,South,Lake Powell,100.0
+2023-12-21,South,Lake Powell,98.7
+2023-12-22,South,Lake Powell,97.3
+2023-12-23,South,Lake Powell,95.9
+2023-12-24,South,Lake Powell,97.7
+2023-12-25,South,Lake Powell,98.1
+2023-12-26,South,Lake Powell,96.7
+2023-12-27,South,Lake Powell,95.3
+2023-12-28,South,Lake Powell,94.9
+2023-12-29,South,Lake Powell,93.5
+2023-12-30,South,Lake Powell,92.2
+2023-12-31,South,Lake Powell,93.2
+2023-01-01,West,Lake Mead,50.3
+2023-01-02,West,Lake Mead,50.8
+2023-01-03,West,Lake Mead,50.2
+2023-01-04,West,Lake Mead,49.7
+2023-01-05,West,Lake Mead,49.1
+2023-01-06,West,Lake Mead,48.6
+2023-01-07,West,Lake Mead,53.0
+2023-01-08,West,Lake Mead,52.3
+2023-01-09,West,Lake Mead,51.6
+2023-01-10,West,Lake Mead,50.9
+2023-01-11,West,Lake Mead,50.2
+2023-01-12,West,Lake Mead,54.3
+2023-01-13,West,Lake Mead,60.4
+2023-01-14,West,Lake Mead,59.5
+2023-01-15,West,Lake Mead,61.0
+2023-01-16,West,Lake Mead,62.4
+2023-01-17,West,Lake Mead,61.6
+2023-01-18,West,Lake Mead,60.8
+2023-01-19,West,Lake Mead,60.0
+2023-01-20,West,Lake Mead,59.2
+2023-01-21,West,Lake Mead,58.4
+2023-01-22,West,Lake Mead,57.7
+2023-01-23,West,Lake Mead,57.0
+2023-01-24,West,Lake Mead,57.8
+2023-01-25,West,Lake Mead,57.1
+2023-01-26,West,Lake Mead,57.4
+2023-01-27,West,Lake Mead,64.9
+2023-01-28,West,Lake Mead,65.8
+2023-01-29,West,Lake Mead,64.8
+2023-01-30,West,Lake Mead,64.0
+2023-01-31,West,Lake Mead,63.1
+2023-02-01,West,Lake Mead,62.2
+2023-02-02,West,Lake Mead,61.4
+2023-02-03,West,Lake Mead,62.2
+2023-02-04,West,Lake Mead,61.3
+2023-02-05,West,Lake Mead,60.5
+2023-02-06,West,Lake Mead,59.7
+2023-02-07,West,Lake Mead,62.1
+2023-02-08,West,Lake Mead,64.9
+2023-02-09,West,Lake Mead,64.1
+2023-02-10,West,Lake Mead,67.3
+2023-02-11,West,Lake Mead,71.3
+2023-02-12,West,Lake Mead,74.0
+2023-02-13,West,Lake Mead,76.8
+2023-02-14,West,Lake Mead,78.7
+2023-02-15,West,Lake Mead,77.6
+2023-02-16,West,Lake Mead,76.6
+2023-02-17,West,Lake Mead,75.6
+2023-02-18,West,Lake Mead,77.0
+2023-02-19,West,Lake Mead,76.6
+2023-02-20,West,Lake Mead,76.1
+2023-02-21,West,Lake Mead,80.0
+2023-02-22,West,Lake Mead,86.1
+2023-02-23,West,Lake Mead,84.9
+2023-02-24,West,Lake Mead,83.7
+2023-02-25,West,Lake Mead,82.5
+2023-02-26,West,Lake Mead,84.9
+2023-02-27,West,Lake Mead,86.2
+2023-02-28,West,Lake Mead,93.0
+2023-03-01,West,Lake Mead,93.8
+2023-03-02,West,Lake Mead,92.5
+2023-03-03,West,Lake Mead,91.6
+2023-03-04,West,Lake Mead,90.2
+2023-03-05,West,Lake Mead,88.9
+2023-03-06,West,Lake Mead,89.8
+2023-03-07,West,Lake Mead,93.5
+2023-03-08,West,Lake Mead,98.8
+2023-03-09,West,Lake Mead,99.1
+2023-03-10,West,Lake Mead,97.7
+2023-03-11,West,Lake Mead,96.2
+2023-03-12,West,Lake Mead,94.8
+2023-03-13,West,Lake Mead,93.4
+2023-03-14,West,Lake Mead,95.9
+2023-03-15,West,Lake Mead,95.3
+2023-03-16,West,Lake Mead,97.0
+2023-03-17,West,Lake Mead,99.4
+2023-03-18,West,Lake Mead,97.8
+2023-03-19,West,Lake Mead,96.3
+2023-03-20,West,Lake Mead,100.0
+2023-03-21,West,Lake Mead,100.0
+2023-03-22,West,Lake Mead,100.0
+2023-03-23,West,Lake Mead,98.5
+2023-03-24,West,Lake Mead,99.3
+2023-03-25,West,Lake Mead,99.3
+2023-03-26,West,Lake Mead,98.4
+2023-03-27,West,Lake Mead,96.8
+2023-03-28,West,Lake Mead,95.3
+2023-03-29,West,Lake Mead,93.7
+2023-03-30,West,Lake Mead,94.8
+2023-03-31,West,Lake Mead,97.2
+2023-04-01,West,Lake Mead,95.5
+2023-04-02,West,Lake Mead,94.8
+2023-04-03,West,Lake Mead,93.9
+2023-04-04,West,Lake Mead,92.3
+2023-04-05,West,Lake Mead,91.2
+2023-04-06,West,Lake Mead,92.9
+2023-04-07,West,Lake Mead,91.3
+2023-04-08,West,Lake Mead,89.8
+2023-04-09,West,Lake Mead,90.0
+2023-04-10,West,Lake Mead,89.1
+2023-04-11,West,Lake Mead,87.6
+2023-04-12,West,Lake Mead,87.0
+2023-04-13,West,Lake Mead,86.0
+2023-04-14,West,Lake Mead,84.4
+2023-04-15,West,Lake Mead,82.9
+2023-04-16,West,Lake Mead,81.4
+2023-04-17,West,Lake Mead,84.6
+2023-04-18,West,Lake Mead,83.9
+2023-04-19,West,Lake Mead,82.4
+2023-04-20,West,Lake Mead,81.0
+2023-04-21,West,Lake Mead,88.1
+2023-04-22,West,Lake Mead,86.4
+2023-04-23,West,Lake Mead,87.0
+2023-04-24,West,Lake Mead,85.3
+2023-04-25,West,Lake Mead,83.7
+2023-04-26,West,Lake Mead,82.1
+2023-04-27,West,Lake Mead,80.4
+2023-04-28,West,Lake Mead,79.0
+2023-04-29,West,Lake Mead,82.1
+2023-04-30,West,Lake Mead,84.7
+2023-05-01,West,Lake Mead,83.1
+2023-05-02,West,Lake Mead,87.4
+2023-05-03,West,Lake Mead,85.8
+2023-05-04,West,Lake Mead,91.6
+2023-05-05,West,Lake Mead,89.8
+2023-05-06,West,Lake Mead,88.0
+2023-05-07,West,Lake Mead,86.2
+2023-05-08,West,Lake Mead,84.6
+2023-05-09,West,Lake Mead,85.5
+2023-05-10,West,Lake Mead,83.9
+2023-05-11,West,Lake Mead,88.4
+2023-05-12,West,Lake Mead,88.4
+2023-05-13,West,Lake Mead,86.6
+2023-05-14,West,Lake Mead,84.8
+2023-05-15,West,Lake Mead,83.2
+2023-05-16,West,Lake Mead,85.7
+2023-05-17,West,Lake Mead,86.6
+2023-05-18,West,Lake Mead,85.3
+2023-05-19,West,Lake Mead,85.8
+2023-05-20,West,Lake Mead,84.0
+2023-05-21,West,Lake Mead,84.3
+2023-05-22,West,Lake Mead,84.2
+2023-05-23,West,Lake Mead,82.5
+2023-05-24,West,Lake Mead,80.8
+2023-05-25,West,Lake Mead,80.2
+2023-05-26,West,Lake Mead,78.5
+2023-05-27,West,Lake Mead,77.4
+2023-05-28,West,Lake Mead,75.7
+2023-05-29,West,Lake Mead,76.4
+2023-05-30,West,Lake Mead,78.2
+2023-05-31,West,Lake Mead,76.6
+2023-06-01,West,Lake Mead,89.0
+2023-06-02,West,Lake Mead,89.9
+2023-06-03,West,Lake Mead,89.4
+2023-06-04,West,Lake Mead,87.5
+2023-06-05,West,Lake Mead,85.7
+2023-06-06,West,Lake Mead,83.9
+2023-06-07,West,Lake Mead,82.1
+2023-06-08,West,Lake Mead,80.4
+2023-06-09,West,Lake Mead,78.7
+2023-06-10,West,Lake Mead,76.9
+2023-06-11,West,Lake Mead,75.2
+2023-06-12,West,Lake Mead,73.5
+2023-06-13,West,Lake Mead,71.9
+2023-06-14,West,Lake Mead,70.3
+2023-06-15,West,Lake Mead,68.7
+2023-06-16,West,Lake Mead,72.6
+2023-06-17,West,Lake Mead,71.0
+2023-06-18,West,Lake Mead,69.9
+2023-06-19,West,Lake Mead,70.2
+2023-06-20,West,Lake Mead,68.6
+2023-06-21,West,Lake Mead,66.9
+2023-06-22,West,Lake Mead,65.4
+2023-06-23,West,Lake Mead,63.8
+2023-06-24,West,Lake Mead,62.2
+2023-06-25,West,Lake Mead,60.5
+2023-06-26,West,Lake Mead,59.1
+2023-06-27,West,Lake Mead,57.7
+2023-06-28,West,Lake Mead,56.3
+2023-06-29,West,Lake Mead,54.9
+2023-06-30,West,Lake Mead,53.5
+2023-07-01,West,Lake Mead,52.2
+2023-07-02,West,Lake Mead,50.8
+2023-07-03,West,Lake Mead,49.4
+2023-07-04,West,Lake Mead,48.2
+2023-07-05,West,Lake Mead,46.9
+2023-07-06,West,Lake Mead,45.7
+2023-07-07,West,Lake Mead,44.4
+2023-07-08,West,Lake Mead,43.0
+2023-07-09,West,Lake Mead,41.8
+2023-07-10,West,Lake Mead,40.7
+2023-07-11,West,Lake Mead,41.5
+2023-07-12,West,Lake Mead,40.4
+2023-07-13,West,Lake Mead,39.2
+2023-07-14,West,Lake Mead,38.0
+2023-07-15,West,Lake Mead,36.8
+2023-07-16,West,Lake Mead,35.6
+2023-07-17,West,Lake Mead,34.4
+2023-07-18,West,Lake Mead,33.3
+2023-07-19,West,Lake Mead,32.3
+2023-07-20,West,Lake Mead,31.1
+2023-07-21,West,Lake Mead,30.0
+2023-07-22,West,Lake Mead,30.9
+2023-07-23,West,Lake Mead,29.7
+2023-07-24,West,Lake Mead,28.8
+2023-07-25,West,Lake Mead,35.5
+2023-07-26,West,Lake Mead,34.4
+2023-07-27,West,Lake Mead,33.3
+2023-07-28,West,Lake Mead,34.2
+2023-07-29,West,Lake Mead,33.0
+2023-07-30,West,Lake Mead,31.8
+2023-07-31,West,Lake Mead,30.7
+2023-08-01,West,Lake Mead,29.6
+2023-08-02,West,Lake Mead,28.6
+2023-08-03,West,Lake Mead,27.6
+2023-08-04,West,Lake Mead,29.0
+2023-08-05,West,Lake Mead,27.8
+2023-08-06,West,Lake Mead,26.7
+2023-08-07,West,Lake Mead,25.7
+2023-08-08,West,Lake Mead,26.1
+2023-08-09,West,Lake Mead,25.1
+2023-08-10,West,Lake Mead,25.3
+2023-08-11,West,Lake Mead,24.4
+2023-08-12,West,Lake Mead,23.4
+2023-08-13,West,Lake Mead,22.4
+2023-08-14,West,Lake Mead,21.6
+2023-08-15,West,Lake Mead,20.7
+2023-08-16,West,Lake Mead,19.8
+2023-08-17,West,Lake Mead,19.0
+2023-08-18,West,Lake Mead,18.1
+2023-08-19,West,Lake Mead,17.3
+2023-08-20,West,Lake Mead,16.4
+2023-08-21,West,Lake Mead,15.6
+2023-08-22,West,Lake Mead,14.9
+2023-08-23,West,Lake Mead,14.8
+2023-08-24,West,Lake Mead,14.1
+2023-08-25,West,Lake Mead,15.4
+2023-08-26,West,Lake Mead,14.5
+2023-08-27,West,Lake Mead,13.6
+2023-08-28,West,Lake Mead,12.9
+2023-08-29,West,Lake Mead,12.2
+2023-08-30,West,Lake Mead,11.5
+2023-08-31,West,Lake Mead,10.9
+2023-09-01,West,Lake Mead,10.2
+2023-09-02,West,Lake Mead,9.5
+2023-09-03,West,Lake Mead,8.9
+2023-09-04,West,Lake Mead,10.1
+2023-09-05,West,Lake Mead,9.4
+2023-09-06,West,Lake Mead,8.9
+2023-09-07,West,Lake Mead,8.3
+2023-09-08,West,Lake Mead,7.7
+2023-09-09,West,Lake Mead,7.1
+2023-09-10,West,Lake Mead,6.6
+2023-09-11,West,Lake Mead,11.8
+2023-09-12,West,Lake Mead,11.3
+2023-09-13,West,Lake Mead,11.6
+2023-09-14,West,Lake Mead,12.6
+2023-09-15,West,Lake Mead,11.9
+2023-09-16,West,Lake Mead,11.3
+2023-09-17,West,Lake Mead,10.7
+2023-09-18,West,Lake Mead,10.2
+2023-09-19,West,Lake Mead,9.7
+2023-09-20,West,Lake Mead,9.1
+2023-09-21,West,Lake Mead,8.6
+2023-09-22,West,Lake Mead,8.0
+2023-09-23,West,Lake Mead,7.4
+2023-09-24,West,Lake Mead,6.9
+2023-09-25,West,Lake Mead,6.5
+2023-09-26,West,Lake Mead,7.1
+2023-09-27,West,Lake Mead,6.6
+2023-09-28,West,Lake Mead,6.2
+2023-09-29,West,Lake Mead,5.8
+2023-09-30,West,Lake Mead,9.4
+2023-10-01,West,Lake Mead,10.0
+2023-10-02,West,Lake Mead,9.5
+2023-10-03,West,Lake Mead,9.1
+2023-10-04,West,Lake Mead,8.8
+2023-10-05,West,Lake Mead,13.0
+2023-10-06,West,Lake Mead,12.7
+2023-10-07,West,Lake Mead,13.9
+2023-10-08,West,Lake Mead,22.0
+2023-10-09,West,Lake Mead,21.5
+2023-10-10,West,Lake Mead,20.9
+2023-10-11,West,Lake Mead,20.4
+2023-10-12,West,Lake Mead,20.5
+2023-10-13,West,Lake Mead,21.0
+2023-10-14,West,Lake Mead,20.5
+2023-10-15,West,Lake Mead,25.4
+2023-10-16,West,Lake Mead,24.9
+2023-10-17,West,Lake Mead,24.3
+2023-10-18,West,Lake Mead,24.2
+2023-10-19,West,Lake Mead,23.7
+2023-10-20,West,Lake Mead,23.1
+2023-10-21,West,Lake Mead,22.5
+2023-10-22,West,Lake Mead,23.6
+2023-10-23,West,Lake Mead,23.1
+2023-10-24,West,Lake Mead,22.6
+2023-10-25,West,Lake Mead,22.1
+2023-10-26,West,Lake Mead,21.5
+2023-10-27,West,Lake Mead,21.0
+2023-10-28,West,Lake Mead,20.4
+2023-10-29,West,Lake Mead,19.8
+2023-10-30,West,Lake Mead,19.4
+2023-10-31,West,Lake Mead,18.9
+2023-11-01,West,Lake Mead,18.6
+2023-11-02,West,Lake Mead,20.8
+2023-11-03,West,Lake Mead,20.5
+2023-11-04,West,Lake Mead,20.0
+2023-11-05,West,Lake Mead,19.6
+2023-11-06,West,Lake Mead,19.4
+2023-11-07,West,Lake Mead,19.1
+2023-11-08,West,Lake Mead,20.6
+2023-11-09,West,Lake Mead,20.2
+2023-11-10,West,Lake Mead,19.9
+2023-11-11,West,Lake Mead,22.6
+2023-11-12,West,Lake Mead,22.2
+2023-11-13,West,Lake Mead,30.0
+2023-11-14,West,Lake Mead,29.5
+2023-11-15,West,Lake Mead,29.0
+2023-11-16,West,Lake Mead,28.5
+2023-11-17,West,Lake Mead,28.0
+2023-11-18,West,Lake Mead,29.2
+2023-11-19,West,Lake Mead,28.7
+2023-11-20,West,Lake Mead,28.3
+2023-11-21,West,Lake Mead,28.6
+2023-11-22,West,Lake Mead,28.2
+2023-11-23,West,Lake Mead,27.7
+2023-11-24,West,Lake Mead,27.3
+2023-11-25,West,Lake Mead,26.8
+2023-11-26,West,Lake Mead,26.3
+2023-11-27,West,Lake Mead,25.9
+2023-11-28,West,Lake Mead,30.8
+2023-11-29,West,Lake Mead,30.4
+2023-11-30,West,Lake Mead,29.9
+2023-12-01,West,Lake Mead,33.7
+2023-12-02,West,Lake Mead,33.2
+2023-12-03,West,Lake Mead,35.3
+2023-12-04,West,Lake Mead,34.9
+2023-12-05,West,Lake Mead,34.3
+2023-12-06,West,Lake Mead,33.9
+2023-12-07,West,Lake Mead,34.2
+2023-12-08,West,Lake Mead,33.7
+2023-12-09,West,Lake Mead,33.3
+2023-12-10,West,Lake Mead,32.8
+2023-12-11,West,Lake Mead,32.4
+2023-12-12,West,Lake Mead,31.9
+2023-12-13,West,Lake Mead,32.4
+2023-12-14,West,Lake Mead,32.0
+2023-12-15,West,Lake Mead,32.7
+2023-12-16,West,Lake Mead,33.2
+2023-12-17,West,Lake Mead,32.7
+2023-12-18,West,Lake Mead,32.3
+2023-12-19,West,Lake Mead,31.8
+2023-12-20,West,Lake Mead,31.4
+2023-12-21,West,Lake Mead,31.1
+2023-12-22,West,Lake Mead,32.6
+2023-12-23,West,Lake Mead,32.2
+2023-12-24,West,Lake Mead,31.7
+2023-12-25,West,Lake Mead,31.4
+2023-12-26,West,Lake Mead,31.0
+2023-12-27,West,Lake Mead,30.7
+2023-12-28,West,Lake Mead,30.4
+2023-12-29,West,Lake Mead,30.0
+2023-12-30,West,Lake Mead,29.7
+2023-12-31,West,Lake Mead,36.0

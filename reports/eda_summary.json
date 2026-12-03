@@ -1,0 +1,155 @@
+{
+  "shape": {
+    "consumption_rows": 1825,
+    "rainfall_rows": 1825,
+    "reservoir_rows": 1825,
+    "regions": 5,
+    "days": 365
+  },
+  "quality": {
+    "consumption": {
+      "null_cells": 1801,
+      "duplicate_region_date": 0,
+      "negative": 0,
+      "zeros": 3
+    },
+    "rainfall": {
+      "null_cells": 0,
+      "duplicate_region_date": 0
+    },
+    "reservoir": {
+      "null_cells": 0,
+      "duplicate_region_date": 0
+    }
+  },
+  "per_zone": {
+    "Central": {
+      "count": 363,
+      "mean": 9594.2,
+      "std": 1489.6,
+      "min": 6372.2,
+      "max": 13817.4,
+      "cv": 0.155
+    },
+    "East": {
+      "count": 357,
+      "mean": 14398.6,
+      "std": 2068.9,
+      "min": 10247.4,
+      "max": 19465.7,
+      "cv": 0.144
+    },
+    "North": {
+      "count": 361,
+      "mean": 12088.2,
+      "std": 1937.3,
+      "min": 7954.6,
+      "max": 17213.4,
+      "cv": 0.16
+    },
+    "South": {
+      "count": 363,
+      "mean": 7900.7,
+      "std": 1342.1,
+      "min": 5050.6,
+      "max": 11922.3,
+      "cv": 0.17
+    },
+    "West": {
+      "count": 357,
+      "mean": 15043.9,
+      "std": 2313.2,
+      "min": 10242.0,
+      "max": 20885.9,
+      "cv": 0.154
+    }
+  },
+  "autocorrelation": {
+    "Central": {
+      "lag_1": 0.839,
+      "lag_7": 0.809,
+      "lag_30": 0.515
+    },
+    "East": {
+      "lag_1": 0.861,
+      "lag_7": 0.834,
+      "lag_30": 0.59
+    },
+    "North": {
+      "lag_1": 0.857,
+      "lag_7": 0.797,
+      "lag_30": 0.583
+    },
+    "South": {
+      "lag_1": 0.79,
+      "lag_7": 0.754,
+      "lag_30": 0.454
+    },
+    "West": {
+      "lag_1": 0.9,
+      "lag_7": 0.855,
+      "lag_30": 0.656
+    }
+  },
+  "seasonality": {
+    "weekend_weekday_ratio": 1.103,
+    "dow_index": {
+      "Mon": 0.961,
+      "Tue": 0.964,
+      "Wed": 0.966,
+      "Thu": 0.963,
+      "Fri": 1.003,
+      "Sat": 1.075,
+      "Sun": 1.068
+    },
+    "peak_month": 7,
+    "trough_month": 1,
+    "peak_trough_ratio": 1.469
+  },
+  "external_correlations": {
+    "Central": {
+      "rainfall": -0.159,
+      "reservoir": -0.785
+    },
+    "East": {
+      "rainfall": -0.028,
+      "reservoir": 0.329
+    },
+    "North": {
+      "rainfall": -0.201,
+      "reservoir": 0.197
+    },
+    "South": {
+      "rainfall": -0.298,
+      "reservoir": -0.725
+    },
+    "West": {
+      "rainfall": -0.278,
+      "reservoir": -0.234
+    }
+  },
+  "anomalies": {
+    "rows": 24,
+    "events": 12,
+    "share_pct": 1.32,
+    "in_training_period": 0,
+    "by_type": {
+      "burst_pipe": {
+        "days": 4,
+        "events": 4
+      },
+      "meter_fault": {
+        "days": 3,
+        "events": 3
+      },
+      "slow_leak": {
+        "days": 14,
+        "events": 2
+      },
+      "supply_cut": {
+        "days": 3,
+        "events": 3
+      }
+    }
+  }
+}

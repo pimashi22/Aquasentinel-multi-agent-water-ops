@@ -1,0 +1,196 @@
+{
+  "train": {
+    "mae": 306.7,
+    "rmse": 393.3,
+    "r2": 0.986,
+    "mape_pct": 2.6
+  },
+  "test": {
+    "mae": 889.6,
+    "rmse": 2417.0,
+    "r2": 0.564,
+    "mape_pct": 7.7
+  },
+  "overfitting_gap_all": 0.422,
+  "overfitting_gap_normal": 0.061,
+  "baseline_mean": {
+    "mae": 2884.0,
+    "rmse": 3892.6,
+    "r2": -0.13,
+    "mape_pct": 33.6
+  },
+  "baseline_lag": {
+    "mae": 1341.1,
+    "rmse": 3376.5,
+    "r2": 0.15,
+    "mape_pct": 12.3
+  },
+  "baseline_lag7": {
+    "mae": 1287.8,
+    "rmse": 2682.1,
+    "r2": 0.463,
+    "mape_pct": 11.4
+  },
+  "model": {
+    "mae": 889.6,
+    "rmse": 2417.0,
+    "r2": 0.564,
+    "mape_pct": 7.7
+  },
+  "lift_over_naive": 0.414,
+  "cv": {
+    "folds": [
+      -1.05,
+      0.914,
+      0.904,
+      0.863,
+      0.793
+    ],
+    "train_rows_per_fold": [
+      245,
+      487,
+      729,
+      971,
+      1213
+    ],
+    "mean_all": 0.485,
+    "std_all": 0.769,
+    "mean_excl_fold1": 0.869,
+    "std_excl_fold1": 0.048
+  },
+  "model_comparison": {
+    "Ridge (linear)": {
+      "mae": 1049.6,
+      "rmse": 2578.6,
+      "r2": 0.504,
+      "mape_pct": 9.0
+    },
+    "RandomForest": {
+      "mae": 950.1,
+      "rmse": 2464.6,
+      "r2": 0.547,
+      "mape_pct": 8.5
+    },
+    "GradientBoosting": {
+      "mae": 902.1,
+      "rmse": 2419.5,
+      "r2": 0.563,
+      "mape_pct": 8.0
+    },
+    "HistGB (deployed)": {
+      "mae": 889.6,
+      "rmse": 2417.0,
+      "r2": 0.564,
+      "mape_pct": 7.7
+    }
+  },
+  "per_zone_normal": {
+    "Central": {
+      "n": 71,
+      "mae": 551.5,
+      "r2": 0.019,
+      "mape_pct": 6.5
+    },
+    "East": {
+      "n": 65,
+      "mae": 651.3,
+      "r2": 0.375,
+      "mape_pct": 5.0
+    },
+    "North": {
+      "n": 69,
+      "mae": 539.0,
+      "r2": 0.418,
+      "mape_pct": 5.0
+    },
+    "South": {
+      "n": 71,
+      "mae": 354.8,
+      "r2": 0.681,
+      "mape_pct": 5.2
+    },
+    "West": {
+      "n": 65,
+      "mae": 635.4,
+      "r2": 0.502,
+      "mape_pct": 4.7
+    }
+  },
+  "per_zone": {
+    "Central": {
+      "n": 73,
+      "mae": 1031.5,
+      "rmse": 3122.9,
+      "r2": 0.129,
+      "mape_pct": 8.1
+    },
+    "East": {
+      "n": 73,
+      "mae": 841.9,
+      "rmse": 1793.9,
+      "r2": 0.072,
+      "mape_pct": 5.1
+    },
+    "North": {
+      "n": 73,
+      "mae": 1174.7,
+      "rmse": 3150.6,
+      "r2": 0.032,
+      "mape_pct": 8.8
+    },
+    "South": {
+      "n": 73,
+      "mae": 472.4,
+      "rmse": 878.1,
+      "r2": 0.344,
+      "mape_pct": 11.1
+    },
+    "West": {
+      "n": 73,
+      "mae": 927.5,
+      "rmse": 2354.1,
+      "r2": 0.152,
+      "mape_pct": 5.6
+    }
+  },
+  "fairness": {
+    "worst_zone": "Central",
+    "best_zone": "West",
+    "mape_gap_pp": 1.8
+  },
+  "on_normal_rows": {
+    "mae": 543.0,
+    "rmse": 745.2,
+    "r2": 0.925,
+    "mape_pct": 5.3
+  },
+  "baseline_lag_normal": {
+    "mae": 1033.5,
+    "rmse": 2554.0,
+    "r2": 0.117,
+    "mape_pct": 10.1
+  },
+  "on_anomaly_rows": {
+    "mae": 5813.9,
+    "rmse": 8997.5,
+    "r2": 0.058,
+    "mape_pct": 47.4
+  },
+  "feature_importance": {
+    "consumption_lag_1": 0.665,
+    "consumption_rolling_28": 0.1932,
+    "day_of_week": 0.0415,
+    "rainfall_mm": 0.0412,
+    "consumption_rolling_7": 0.032,
+    "consumption_lag_7": 0.0086,
+    "rainfall_rolling_7": 0.0073,
+    "rainfall_lag_1": 0.0053,
+    "consumption_lag_2": 0.0019,
+    "reservoir_lag_1": 0.0013,
+    "doy_cos": 0.0012,
+    "zone_South": 0.0005,
+    "lag1_over_28": 0.0004,
+    "zone_West": 0.0004,
+    "zone_North": 0.0002
+  }
+}

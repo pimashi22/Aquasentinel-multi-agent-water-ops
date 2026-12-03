@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "aquasentinel": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "aquasentinel.mcp_server"],
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  }
+}

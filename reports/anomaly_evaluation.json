@@ -1,0 +1,370 @@
+{
+  "baselines": {
+    "Central": {
+      "mean": 9829.041615120275,
+      "std": 1521.992702576015,
+      "n_days": 291
+    },
+    "East": {
+      "mean": 14708.420068728523,
+      "std": 2117.6038483030206,
+      "n_days": 291
+    },
+    "North": {
+      "mean": 12370.632302405498,
+      "std": 1990.9739029201594,
+      "n_days": 291
+    },
+    "South": {
+      "mean": 8142.493092783506,
+      "std": 1341.8153837084883,
+      "n_days": 291
+    },
+    "West": {
+      "mean": 15382.124054982816,
+      "std": 2374.2917986135626,
+      "n_days": 291
+    }
+  },
+  "residual_std_holdout": 643.5,
+  "residual_std_in_sample": 393.3,
+  "day_level": {
+    "A. spike (z-score)": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 14,
+      "tn": 341,
+      "precision": 1.0,
+      "recall": 0.417,
+      "f1": 0.588,
+      "false_alarm_rate": 0.0
+    },
+    "B. drift (trailing)": {
+      "tp": 9,
+      "fp": 5,
+      "fn": 15,
+      "tn": 336,
+      "precision": 0.643,
+      "recall": 0.375,
+      "f1": 0.474,
+      "false_alarm_rate": 0.0147
+    },
+    "C. residual (forecast)": {
+      "tp": 12,
+      "fp": 7,
+      "fn": 12,
+      "tn": 334,
+      "precision": 0.632,
+      "recall": 0.5,
+      "f1": 0.558,
+      "false_alarm_rate": 0.0205
+    },
+    "COMBINED (any detector)": {
+      "tp": 20,
+      "fp": 11,
+      "fn": 4,
+      "tn": 330,
+      "precision": 0.645,
+      "recall": 0.833,
+      "f1": 0.727,
+      "false_alarm_rate": 0.0323
+    },
+    "HIGH CONF (2+ agree)": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 14,
+      "tn": 340,
+      "precision": 0.909,
+      "recall": 0.417,
+      "f1": 0.571,
+      "false_alarm_rate": 0.0029
+    }
+  },
+  "by_type": {
+    "burst_pipe": {
+      "total_days": 4,
+      "A. spike (z-score)": {
+        "caught": 4,
+        "recall": 1.0
+      },
+      "B. drift (trailing)": {
+        "caught": 1,
+        "recall": 0.25
+      },
+      "C. residual (forecast)": {
+        "caught": 4,
+        "recall": 1.0
+      },
+      "COMBINED (any detector)": {
+        "caught": 4,
+        "recall": 1.0
+      },
+      "HIGH CONF (2+ agree)": {
+        "caught": 4,
+        "recall": 1.0
+      }
+    },
+    "meter_fault": {
+      "total_days": 3,
+      "A. spike (z-score)": {
+        "caught": 3,
+        "recall": 1.0
+      },
+      "B. drift (trailing)": {
+        "caught": 0,
+        "recall": 0.0
+      },
+      "C. residual (forecast)": {
+        "caught": 3,
+        "recall": 1.0
+      },
+      "COMBINED (any detector)": {
+        "caught": 3,
+        "recall": 1.0
+      },
+      "HIGH CONF (2+ agree)": {
+        "caught": 3,
+        "recall": 1.0
+      }
+    },
+    "slow_leak": {
+      "total_days": 14,
+      "A. spike (z-score)": {
+        "caught": 0,
+        "recall": 0.0
+      },
+      "B. drift (trailing)": {
+        "caught": 8,
+        "recall": 0.57
+      },
+      "C. residual (forecast)": {
+        "caught": 2,
+        "recall": 0.14
+      },
+      "COMBINED (any detector)": {
+        "caught": 10,
+        "recall": 0.71
+      },
+      "HIGH CONF (2+ agree)": {
+        "caught": 0,
+        "recall": 0.0
+      }
+    },
+    "supply_cut": {
+      "total_days": 3,
+      "A. spike (z-score)": {
+        "caught": 3,
+        "recall": 1.0
+      },
+      "B. drift (trailing)": {
+        "caught": 0,
+        "recall": 0.0
+      },
+      "C. residual (forecast)": {
+        "caught": 3,
+        "recall": 1.0
+      },
+      "COMBINED (any detector)": {
+        "caught": 3,
+        "recall": 1.0
+      },
+      "HIGH CONF (2+ agree)": {
+        "caught": 3,
+        "recall": 1.0
+      }
+    }
+  },
+  "event_level": {
+    "caught": 12,
+    "total": 12,
+    "events": [
+      {
+        "anomaly_event_id": "EVT001",
+        "anomaly_type": "burst_pipe",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT002",
+        "anomaly_type": "burst_pipe",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT003",
+        "anomaly_type": "burst_pipe",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT004",
+        "anomaly_type": "burst_pipe",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT005",
+        "anomaly_type": "supply_cut",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT006",
+        "anomaly_type": "supply_cut",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT007",
+        "anomaly_type": "supply_cut",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT008",
+        "anomaly_type": "meter_fault",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT009",
+        "anomaly_type": "meter_fault",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT010",
+        "anomaly_type": "meter_fault",
+        "days": 1,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT011",
+        "anomaly_type": "slow_leak",
+        "days": 7,
+        "caught": 1,
+        "first_day_caught": 1
+      },
+      {
+        "anomaly_event_id": "EVT012",
+        "anomaly_type": "slow_leak",
+        "days": 7,
+        "caught": 1,
+        "first_day_caught": 1
+      }
+    ]
+  },
+  "threshold_sweep": {
+    "1.5": {
+      "tp": 10,
+      "fp": 25,
+      "fn": 14,
+      "tn": 316,
+      "precision": 0.286,
+      "recall": 0.417,
+      "f1": 0.339,
+      "false_alarm_rate": 0.0733
+    },
+    "2.0": {
+      "tp": 10,
+      "fp": 5,
+      "fn": 14,
+      "tn": 336,
+      "precision": 0.667,
+      "recall": 0.417,
+      "f1": 0.513,
+      "false_alarm_rate": 0.0147
+    },
+    "2.5": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 14,
+      "tn": 341,
+      "precision": 1.0,
+      "recall": 0.417,
+      "f1": 0.588,
+      "false_alarm_rate": 0.0
+    },
+    "3.0": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 14,
+      "tn": 341,
+      "precision": 1.0,
+      "recall": 0.417,
+      "f1": 0.588,
+      "false_alarm_rate": 0.0
+    },
+    "3.5": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 14,
+      "tn": 341,
+      "precision": 1.0,
+      "recall": 0.417,
+      "f1": 0.588,
+      "false_alarm_rate": 0.0
+    },
+    "4.0": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 14,
+      "tn": 341,
+      "precision": 1.0,
+      "recall": 0.417,
+      "f1": 0.588,
+      "false_alarm_rate": 0.0
+    }
+  },
+  "per_zone": {
+    "Central": {
+      "true_anomalies": 2,
+      "caught": 2,
+      "false_alarms": 3
+    },
+    "East": {
+      "true_anomalies": 8,
+      "caught": 5,
+      "false_alarms": 1
+    },
+    "North": {
+      "true_anomalies": 4,
+      "caught": 4,
+      "false_alarms": 1
+    },
+    "South": {
+      "true_anomalies": 2,
+      "caught": 2,
+      "false_alarms": 3
+    },
+    "West": {
+      "true_anomalies": 8,
+      "caught": 7,
+      "false_alarms": 3
+    }
+  },
+  "confidence_tiers": {
+    "high": {
+      "alerts": 11,
+      "real": 10,
+      "false": 1,
+      "precision": 0.909
+    },
+    "review": {
+      "alerts": 20,
+      "real": 10,
+      "false": 10,
+      "precision": 0.5
+    }
+  }
+}

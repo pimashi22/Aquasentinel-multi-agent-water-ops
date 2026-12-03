@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "start_date": "2023-01-01",
+  "n_days": 365,
+  "regions": [
+    "Central",
+    "East",
+    "North",
+    "South",
+    "West"
+  ],
+  "rows_per_file": 1825,
+  "test_fraction": 0.2,
+  "signal_parameters": {
+    "seasonal_amplitude": 0.18,
+    "ar1_phi": 0.55,
+    "noise_sd": 0.045,
+    "annual_growth": 0.03
+  },
+  "anomaly_plan": {
+    "burst_pipe": 4,
+    "supply_cut": 3,
+    "meter_fault": 3,
+    "slow_leak": 2
+  },
+  "anomaly_rows_injected": 24,
+  "note": "Anomalies injected only into the final 20% of dates so that training-set baselines (mean/std per zone) remain uncontaminated."
+}

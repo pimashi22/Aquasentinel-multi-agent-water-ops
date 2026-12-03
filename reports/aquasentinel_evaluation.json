@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-09-13T16:22:31+00:00",
+  "mode": "deterministic fallback (LLM deliberately disabled for repeatability)",
+  "routing": {
+    "correct": 6,
+    "total": 6,
+    "accuracy": 1.0,
+    "cases": [
+      {
+        "query": "show the latest reservoir level in West",
+        "expected": "collector",
+        "actual": "collector",
+        "correct": true,
+        "request_success": true
+      },
+      {
+        "query": "forecast Central for 2024-01-01",
+        "expected": "analysis",
+        "actual": "analysis",
+        "correct": true,
+        "request_success": true
+      },
+      {
+        "query": "check anomaly in Central on 2023-10-23",
+        "expected": "analysis",
+        "actual": "analysis",
+        "correct": true,
+        "request_success": true
+      },
+      {
+        "query": "complaint: burst pipe near sensor S7 in East",
+        "expected": "alert",
+        "actual": "alert",
+        "correct": true,
+        "request_success": true
+      },
+      {
+        "query": "weekly report for North",
+        "expected": "summarizer",
+        "actual": "summarizer",
+        "correct": true,
+        "request_success": true
+      },
+      {
+        "query": "show system health and capabilities",
+        "expected": "system",
+        "actual": "system",
+        "correct": true,
+        "request_success": true
+      }
+    ]
+  },
+  "entity_extraction": {
+    "correct": 3,
+    "total": 3,
+    "exact_match": 1.0,
+    "cases": [
+      {
+        "query": "Sensor S7 failed in East on 2023-11-02",
+        "expected": {
+          "sensor_id": "S7",
+          "zone": "East",
+          "date": "2023-11-02"
+        },
+        "actual": {
+          "zone": "East",
+          "date": "2023-11-02",
+          "sensor_id": "S7",
+          "period_days": 1
+        },
+        "correct": true
+      },
+      {
+        "query": "weekly usage for South",
+        "expected": {
+          "zone": "South",
+          "period_days": 7
+        },
+        "actual": {
+          "zone": "South",
+          "date": null,
+          "sensor_id": null,
+          "period_days": 7
+        },
+        "correct": true
+      },
+      {
+        "query": "meter WM-NOR-001 in North",
+        "expected": {
+          "sensor_id": "WM-NOR-001",
+          "zone": "North"
+        },
+        "actual": {
+          "zone": "North",
+          "date": null,
+          "sensor_id": "WM-NOR-001",
+          "period_days": 1
+        },
+        "correct": true
+      }
+    ]
+  },
+  "security_validation": {
+    "passed": 2,
+    "total": 2,
+    "checks": [
+      {
+        "check": "invalid thread rejected",
+        "passed": true
+      },
+      {
+        "check": "unknown zone rejected",
+        "passed": true
+      }
+    ]
+  },
+  "notes": [
+    "This is a small engineering smoke evaluation, not a production benchmark.",
+    "The anomaly case uses a known injected burst-pipe event.",
+    "Run a separately labelled evaluation with the configured LLM before the final report."
+  ]
+}
