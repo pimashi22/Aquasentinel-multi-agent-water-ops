@@ -69,6 +69,10 @@ Instead of one monolithic app, it is a **five-agent system** coordinated by a La
   <img src="docs/images/anomalies.png" alt="Anomaly detection"><br>
   <sub><b>Anomalies:</b> flagged readings for human review</sub>
 </td>
+<td width="50%" align="center">
+  <img src="docs/images/agent-status.png" alt="Agent status"><br>
+  <sub><b>Agent status:</b> health of all five agents</sub>
+</td>
 </tr>
 <tr>
 <td width="50%" align="center">
