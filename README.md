@@ -38,11 +38,9 @@
 </p>
 -->
 
-<!-- SCREENSHOT: save an image as docs/images/dashboard.png, then uncomment
 <p align="center">
-  <img src="docs/images/dashboard.png" alt="AquaSentinel dashboard" width="90%">
+  <img src="docs/images/dashboard-overview.png" alt="AquaSentinel AI dashboard" width="90%">
 </p>
--->
 
 ---
 
