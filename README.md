@@ -61,6 +61,29 @@ Instead of one monolithic app, it is a **five-agent system** coordinated by a La
 
 ---
 
+## 🖼️ Screenshots
+
+<table>
+<tr>
+<td width="50%" align="center">
+  <img src="docs/images/anomalies.png" alt="Anomaly detection"><br>
+  <sub><b>Anomalies:</b> flagged readings for human review</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <img src="docs/images/incident-queue.png" alt="Incident queue"><br>
+  <sub><b>Incident queue:</b> classified, deduplicated complaints</sub>
+</td>
+<td width="50%" align="center">
+  <img src="docs/images/agent-status.png" alt="Agent status"><br>
+  <sub><b>Agent status:</b> health of all five agents</sub>
+</td>
+</tr>
+</table>
+
+---
+
 <a id="features"></a>
 ## ✨ Features
 
